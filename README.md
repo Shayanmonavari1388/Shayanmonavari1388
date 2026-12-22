@@ -1,16 +1,29 @@
-## Hi there 👋
+# سلام، من شایان منوری هستم
 
-<!--
-**Shayanmonavari1388/Shayanmonavari1388** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+توسعه‌دهنده نرم‌افزار و سازنده ابزارهای کاربردی وب، شبکه و دسکتاپ زیر برند **Sh.M Labs**. روی پروژه‌هایی کار می‌کنم که مسئله واقعی حل کنند: مانیتورینگ سایت، مدیریت اشتراک‌ها، ابزارهای شبکه و انتشار ساده نرم‌افزار.
 
-Here are some ideas to get you started:
+- وب‌سایت: https://shayanmonavari.ir
+- تمرکز: Python، وب، شبکه، امنیت کاربردی و رابط کاربری فارسی/انگلیسی
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## پروژه‌های منتخب
+
+- [Sh.M SitePulse](https://github.com/Shayanmonavari1388/shm-sitepulse) — مانیتورینگ سلامت و سئوی سایت
+- [Sh.M SubWatch](https://github.com/Shayanmonavari1388/Sh.M-SubWatch) — مدیریت اشتراک‌ها و هزینه‌های نرم‌افزاری
+- [Sh.M Network & IT Suite](https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite) — ابزار دسکتاپ شبکه و فناوری اطلاعات
+- [WordPress on Railway](https://github.com/Shayanmonavari1388/wordpress_railway-) — اجرای آماده وردپرس روی Railway
+
+---
+
+# Hi, I am Shayan Monavari
+
+I build practical web, network, and desktop tools under **Sh.M Labs**, with a focus on useful software, clean interfaces, and Persian/English experiences.
+
+- Website: https://shayanmonavari.ir
+- Focus: Python, web development, networking, applied security, and bilingual interfaces
+
+## Selected projects
+
+- [Sh.M SitePulse](https://github.com/Shayanmonavari1388/shm-sitepulse) — website health and SEO monitoring
+- [Sh.M SubWatch](https://github.com/Shayanmonavari1388/Sh.M-SubWatch) — subscription and software-cost manager
+- [Sh.M Network & IT Suite](https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite) — desktop network and IT workstation
+- [WordPress on Railway](https://github.com/Shayanmonavari1388/wordpress_railway-) — ready-to-deploy WordPress on Railway
