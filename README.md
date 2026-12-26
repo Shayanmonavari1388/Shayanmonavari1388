@@ -37,10 +37,10 @@ I build practical web, network, and desktop software under **Sh.M** — tools th
 | Project | What it does | Version | Try it |
 | --- | --- | :---: | --- |
 | **[Sh.M LiveDub](https://github.com/Shayanmonavari1388/shm-livdub)** | Live AI dubbing for Chrome tabs, video files, and Android | `v1.1.6` | [Live site](https://shayanmonavari1388.github.io/shm-livdub/) |
+| **[Sh.M Daily Accounting](https://hesab.shayanmonavari.ir)** | Daily income and expense accounting with Jalali/Gregorian calendars, reports, and Rial/Toman switching | `Live` | [Open app](https://hesab.shayanmonavari.ir) |
 | **[Sh.M SitePulse](https://github.com/Shayanmonavari1388/shm-sitepulse)** | Website health, SSL, security-header, and SEO monitoring with alerts, periodic checks, and daily reports | `v0.5.0` | [Live site](https://shayanmonavari1388.github.io/shm-sitepulse/) · [Releases](https://github.com/Shayanmonavari1388/shm-sitepulse/releases) |
 | **[Sh.M SiteWatch](https://watch.shayanmonavari.ir)** | Public cloud website monitoring on Cloudflare Workers with a unified Sh.M account | `Live` | [Open app](https://watch.shayanmonavari.ir) |
 | **[Sh.M-SubWatch](https://github.com/Shayanmonavari1388/Sh.M-SubWatch)** | Subscription and software-cost manager for Windows and Linux, with renewal alerts | `v0.1.0` | [Web app](https://subwatch.shayanmonavari.ir) · [Releases](https://github.com/Shayanmonavari1388/Sh.M-SubWatch/releases) |
-| **[Sh.M Daily Accounting](https://hesab.shayanmonavari.ir)** | Daily income and expense accounting with Jalali/Gregorian calendars, reports, and Rial/Toman switching | `Live` | [Open app](https://hesab.shayanmonavari.ir) |
 | **[Sh.M Network & IT Suite](https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite)** | Modular desktop workstation for network diagnostics, DNS, TLS, and IT administration | `v3.3.1` | [Releases](https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite/releases/latest) |
 | **[Sh.M Control](https://github.com/Shayanmonavari1388/Sh.M-control)** | Windows system, gaming, and network utility | `v1.1.0` | [Releases](https://github.com/Shayanmonavari1388/Sh.M-control/releases/latest) |
 | **[Sh.M Lock](https://myket.ir/app/com.shm.lock)** | Android app lock and privacy protection with PIN, biometrics, and a fake calculator | `v1.0.1` | [Myket](https://myket.ir/app/com.shm.lock) |
@@ -71,19 +71,25 @@ Live AI dubbing for Chrome tabs, video files, and Android.<br>
 <a href="https://shayanmonavari1388.github.io/shm-livdub/">Demo</a> · <a href="https://github.com/Shayanmonavari1388/shm-livdub">Repository</a>
 </td>
 <td align="center" width="33%">
+<a href="https://hesab.shayanmonavari.ir"><img src="https://shm-sitepulse-api.shayanmonavary1404.workers.dev/assets/accounting-icon.webp" alt="Sh.M Daily Accounting icon" width="120"></a><br>
+<strong>Sh.M Daily Accounting</strong><br>
+Daily income and expense accounting with Jalali/Gregorian calendars, reports, and Rial/Toman switching.<br>
+<a href="https://hesab.shayanmonavari.ir">Demo</a>
+</td>
+<td align="center" width="33%">
 <a href="https://shayanmonavari1388.github.io/shm-sitepulse/"><img src="https://shm-sitepulse-api.shayanmonavary1404.workers.dev/assets/icon.webp" alt="Sh.M SitePulse icon" width="120"></a><br>
 <strong>Sh.M SitePulse</strong><br>
 Website health, SSL, security-header, and SEO monitoring with alerts and daily reports.<br>
 <a href="https://shayanmonavari1388.github.io/shm-sitepulse/">Demo</a> · <a href="https://github.com/Shayanmonavari1388/shm-sitepulse/releases">Download</a>
 </td>
+</tr>
+<tr>
 <td align="center" width="33%">
 <a href="https://watch.shayanmonavari.ir"><img src="https://watch.shayanmonavari.ir/assets/icon.webp" alt="Sh.M SiteWatch icon" width="120"></a><br>
 <strong>Sh.M SiteWatch</strong><br>
 Public cloud website monitoring on Cloudflare Workers with a unified Sh.M account.<br>
 <a href="https://watch.shayanmonavari.ir">Demo</a>
 </td>
-</tr>
-<tr>
 <td align="center" width="33%">
 <a href="https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite/releases/latest"><img src="https://raw.githubusercontent.com/Shayanmonavari1388/ShM-Network-IT-Suite/main/resources/icons/app.png" alt="Sh.M Network and IT Suite icon" width="120"></a><br>
 <strong>Sh.M Network &amp; IT Suite</strong><br>
@@ -96,22 +102,14 @@ Modular desktop workstation for network diagnostics, DNS, TLS, and IT administra
 Windows system, gaming, and network utility.<br>
 <a href="https://github.com/Shayanmonavari1388/Sh.M-control/releases/latest">Download</a> · <a href="https://github.com/Shayanmonavari1388/Sh.M-control">Repository</a>
 </td>
+</tr>
+<tr>
 <td align="center" width="33%">
 <a href="https://subwatch.shayanmonavari.ir"><img src="https://subwatch.shayanmonavari.ir/assets/icon.webp" alt="Sh.M-SubWatch icon" width="120"></a><br>
 <strong>Sh.M-SubWatch</strong><br>
 Subscription and software-cost manager for Windows and Linux, with renewal alerts.<br>
 <a href="https://subwatch.shayanmonavari.ir">Demo</a> · <a href="https://github.com/Shayanmonavari1388/Sh.M-SubWatch/releases">Download</a>
 </td>
-</tr>
-<tr>
-<td align="center" width="33%">
-<a href="https://hesab.shayanmonavari.ir"><img src="https://img.shields.io/badge/Sh.M-Daily_Accounting-0F766E?style=for-the-badge" alt="Sh.M Daily Accounting"></a><br>
-<strong>Sh.M Daily Accounting</strong><br>
-Daily income and expense accounting with Jalali/Gregorian calendars, reports, and Rial/Toman switching.<br>
-<a href="https://hesab.shayanmonavari.ir">Demo</a>
-</td>
-</tr>
-<tr>
 <td align="center" width="33%">
 <a href="https://myket.ir/app/com.shm.lock"><img src="https://portfolio.shayanmonavari.ir/shm-lock-icon.jpg" alt="Sh.M Lock icon" width="120"></a><br>
 <strong>Sh.M Lock</strong><br>
@@ -124,6 +122,8 @@ Android app lock and privacy protection with PIN, biometrics, and a fake calcula
 Android internet speed test and network tools, built with Kotlin.<br>
 <a href="https://myket.ir/app/com.shm.netspeedo">Myket</a>
 </td>
+</tr>
+<tr>
 <td align="center" width="33%">
 <a href="https://myket.ir/app/com.shm.devicemonitor"><img src="https://portfolio.shayanmonavari.ir/device-monitor-icon.png" alt="Sh.M Device Monitor icon" width="120"></a><br>
 <strong>Sh.M Device Monitor</strong><br>
@@ -156,10 +156,10 @@ Android hardware and network monitoring for CPU, RAM, battery, and storage.<br>
 | پروژه | کاربرد | نسخه | لینک |
 | --- | --- | :---: | --- |
 | **[Sh.M LiveDub](https://github.com/Shayanmonavari1388/shm-livdub)** | دوبله زنده با هوش مصنوعی برای تب‌های کروم، فایل‌های ویدیویی و اندروید | `v1.1.6` | [سایت زنده](https://shayanmonavari1388.github.io/shm-livdub/) |
+| **[حساب‌وکتاب روزانه](https://hesab.shayanmonavari.ir)** | حسابداری روزانه درآمد و هزینه با تقویم جلالی/میلادی، گزارش و جابه‌جایی ریال/تومان | `زنده` | [باز کردن برنامه](https://hesab.shayanmonavari.ir) |
 | **[Sh.M SitePulse](https://github.com/Shayanmonavari1388/shm-sitepulse)** | مانیتورینگ سلامت، SSL، هدرهای امنیتی و سئوی سایت با هشدار و گزارش روزانه | `v0.5.0` | [سایت زنده](https://shayanmonavari1388.github.io/shm-sitepulse/) |
 | **[Sh.M SiteWatch](https://watch.shayanmonavari.ir)** | پایش عمومی سایت روی Cloudflare Workers با حساب یکپارچه Sh.M | `زنده` | [باز کردن برنامه](https://watch.shayanmonavari.ir) |
 | **[Sh.M-SubWatch](https://github.com/Shayanmonavari1388/Sh.M-SubWatch)** | مدیریت اشتراک‌ها و هزینه‌های نرم‌افزاری با هشدار تمدید | `v0.1.0` | [نسخه وب](https://subwatch.shayanmonavari.ir) |
-| **[حساب‌وکتاب روزانه](https://hesab.shayanmonavari.ir)** | حسابداری روزانه درآمد و هزینه با تقویم جلالی/میلادی، گزارش و جابه‌جایی ریال/تومان | `زنده` | [باز کردن برنامه](https://hesab.shayanmonavari.ir) |
 | **[Sh.M Network & IT Suite](https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite)** | ایستگاه کاری دسکتاپ ماژولار برای عیب‌یابی شبکه، DNS و TLS | `v3.3.1` | [نسخه‌ها](https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite/releases/latest) |
 | **[Sh.M Control](https://github.com/Shayanmonavari1388/Sh.M-control)** | ابزار ویندوزی مدیریت سیستم، بازی و شبکه | `v1.1.0` | [نسخه‌ها](https://github.com/Shayanmonavari1388/Sh.M-control/releases/latest) |
 | **[WordPress on Railway](https://github.com/Shayanmonavari1388/wordpress_railway-)** | اجرای آماده وردپرس روی Railway با MySQL و فضای ماندگار | `WP 7.2.0 / PHP 8.4` | [راهنمای استقرار](https://github.com/Shayanmonavari1388/wordpress_railway-#readme) |
@@ -175,19 +175,25 @@ Android hardware and network monitoring for CPU, RAM, battery, and storage.<br>
 <a href="https://shayanmonavari1388.github.io/shm-livdub/">دمو</a> · <a href="https://github.com/Shayanmonavari1388/shm-livdub">مخزن</a>
 </td>
 <td align="center" width="33%">
+<a href="https://hesab.shayanmonavari.ir"><img src="https://shm-sitepulse-api.shayanmonavary1404.workers.dev/assets/accounting-icon.webp" alt="آیکون حساب‌وکتاب روزانه" width="120"></a><br>
+<strong>حساب‌وکتاب روزانه</strong><br>
+حسابداری روزانه درآمد و هزینه با تقویم جلالی/میلادی، گزارش و جابه‌جایی ریال/تومان.<br>
+<a href="https://hesab.shayanmonavari.ir">دمو</a>
+</td>
+<td align="center" width="33%">
 <a href="https://shayanmonavari1388.github.io/shm-sitepulse/"><img src="https://shm-sitepulse-api.shayanmonavary1404.workers.dev/assets/icon.webp" alt="Sh.M SitePulse icon" width="120"></a><br>
 <strong>Sh.M SitePulse</strong><br>
 مانیتورینگ سلامت، SSL، هدرهای امنیتی و سئوی سایت با هشدار و گزارش روزانه.<br>
 <a href="https://shayanmonavari1388.github.io/shm-sitepulse/">دمو</a> · <a href="https://github.com/Shayanmonavari1388/shm-sitepulse/releases">دانلود</a>
 </td>
+</tr>
+<tr>
 <td align="center" width="33%">
 <a href="https://watch.shayanmonavari.ir"><img src="https://watch.shayanmonavari.ir/assets/icon.webp" alt="Sh.M SiteWatch icon" width="120"></a><br>
 <strong>Sh.M SiteWatch</strong><br>
 پایش عمومی سایت روی Cloudflare Workers با حساب یکپارچه Sh.M.<br>
 <a href="https://watch.shayanmonavari.ir">دمو</a>
 </td>
-</tr>
-<tr>
 <td align="center" width="33%">
 <a href="https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite/releases/latest"><img src="https://raw.githubusercontent.com/Shayanmonavari1388/ShM-Network-IT-Suite/main/resources/icons/app.png" alt="Sh.M Network and IT Suite icon" width="120"></a><br>
 <strong>Sh.M Network &amp; IT Suite</strong><br>
@@ -200,22 +206,14 @@ Android hardware and network monitoring for CPU, RAM, battery, and storage.<br>
 ابزار ویندوزی مدیریت سیستم، بازی و شبکه.<br>
 <a href="https://github.com/Shayanmonavari1388/Sh.M-control/releases/latest">دانلود</a> · <a href="https://github.com/Shayanmonavari1388/Sh.M-control">مخزن</a>
 </td>
+</tr>
+<tr>
 <td align="center" width="33%">
 <a href="https://subwatch.shayanmonavari.ir"><img src="https://subwatch.shayanmonavari.ir/assets/icon.webp" alt="Sh.M-SubWatch icon" width="120"></a><br>
 <strong>Sh.M-SubWatch</strong><br>
 مدیریت اشتراک‌ها و هزینه‌های نرم‌افزاری با هشدار تمدید.<br>
 <a href="https://subwatch.shayanmonavari.ir">دمو</a> · <a href="https://github.com/Shayanmonavari1388/Sh.M-SubWatch/releases">دانلود</a>
 </td>
-</tr>
-<tr>
-<td align="center" width="33%">
-<a href="https://hesab.shayanmonavari.ir"><img src="https://img.shields.io/badge/Sh.M-Daily_Accounting-0F766E?style=for-the-badge" alt="حساب‌وکتاب روزانه"></a><br>
-<strong>حساب‌وکتاب روزانه</strong><br>
-حسابداری روزانه درآمد و هزینه با تقویم جلالی/میلادی، گزارش و جابه‌جایی ریال/تومان.<br>
-<a href="https://hesab.shayanmonavari.ir">دمو</a>
-</td>
-</tr>
-<tr>
 <td align="center" width="33%">
 <a href="https://myket.ir/app/com.shm.lock"><img src="https://portfolio.shayanmonavari.ir/shm-lock-icon.jpg" alt="آیکون Sh.M Lock" width="120"></a><br>
 <strong>Sh.M Lock</strong><br>
@@ -228,6 +226,8 @@ Android hardware and network monitoring for CPU, RAM, battery, and storage.<br>
 تست سرعت اینترنت و ابزار شبکه اندروید با Kotlin.<br>
 <a href="https://myket.ir/app/com.shm.netspeedo">مایکت</a>
 </td>
+</tr>
+<tr>
 <td align="center" width="33%">
 <a href="https://myket.ir/app/com.shm.devicemonitor"><img src="https://portfolio.shayanmonavari.ir/device-monitor-icon.png" alt="آیکون Sh.M Device Monitor" width="120"></a><br>
 <strong>Sh.M Device Monitor</strong><br>
