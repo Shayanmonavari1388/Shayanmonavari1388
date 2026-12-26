@@ -43,13 +43,19 @@ I build practical web, network, and desktop software under **Sh.M** — tools th
 | **[Sh.M Daily Accounting](https://hesab.shayanmonavari.ir)** | Daily income and expense accounting with Jalali/Gregorian calendars, reports, and Rial/Toman switching | `Live` | [Open app](https://hesab.shayanmonavari.ir) |
 | **[Sh.M Network & IT Suite](https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite)** | Modular desktop workstation for network diagnostics, DNS, TLS, and IT administration | `v3.3.1` | [Releases](https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite/releases/latest) |
 | **[Sh.M Control](https://github.com/Shayanmonavari1388/Sh.M-control)** | Windows system, gaming, and network utility | `v1.1.0` | [Releases](https://github.com/Shayanmonavari1388/Sh.M-control/releases/latest) |
+| **[Sh.M Lock](https://myket.ir/app/com.shm.lock)** | Android app lock and privacy protection with PIN, biometrics, and a fake calculator | `v1.0.1` | [Myket](https://myket.ir/app/com.shm.lock) |
+| **[NetSpeedo](https://myket.ir/app/com.shm.netspeedo)** | Android internet speed test and network tools, built with Kotlin | `v1.1.0` | [Myket](https://myket.ir/app/com.shm.netspeedo) |
+| **[Sh.M Device Monitor](https://myket.ir/app/com.shm.devicemonitor)** | Android hardware and network monitoring for CPU, RAM, battery, and storage | `v1.0` | [Myket](https://myket.ir/app/com.shm.devicemonitor) |
+| **[Sh.M Lock](https://myket.ir/app/com.shm.lock)** | قفل برنامه و حریم خصوصی اندروید با PIN، بیومتریک و ماشین‌حساب مخفی | `v1.0.1` | [مایکت](https://myket.ir/app/com.shm.lock) |
+| **[NetSpeedo](https://myket.ir/app/com.shm.netspeedo)** | تست سرعت اینترنت و ابزار شبکه اندروید با Kotlin | `v1.1.0` | [مایکت](https://myket.ir/app/com.shm.netspeedo) |
+| **[Sh.M Device Monitor](https://myket.ir/app/com.shm.devicemonitor)** | پایش سخت‌افزار و شبکه اندروید؛ پردازنده، رم، باتری و حافظه | `v1.0` | [مایکت](https://myket.ir/app/com.shm.devicemonitor) |
 | **[WordPress on Railway](https://github.com/Shayanmonavari1388/wordpress_railway-)** | Ready-to-deploy WordPress on Railway with MySQL and persistent storage | `WP 7.2.0 / PHP 8.4` | [Deploy guide](https://github.com/Shayanmonavari1388/wordpress_railway-#readme) |
 
 ## Tech stack
 
 | Area | Tools |
 | --- | --- |
-| **Languages** | Python · JavaScript/TypeScript · PHP |
+| **Languages** | Python · JavaScript/TypeScript · PHP · Kotlin (Android) |
 | **Desktop** | PySide6 · SQLite · PyInstaller · Inno Setup |
 | **Web** | HTML/CSS/JavaScript · WordPress · Cloudflare Pages/Workers · Docker |
 | **Focus** | Networking · DNS/TLS diagnostics · website SEO and monitoring · applied security · Persian/English interfaces |
@@ -107,17 +113,29 @@ Daily income and expense accounting with Jalali/Gregorian calendars, reports, an
 </tr>
 <tr>
 <td align="center" width="33%">
-<a href="https://hesab.shayanmonavari.ir"><img src="https://img.shields.io/badge/Sh.M-Daily_Accounting-0F766E?style=for-the-badge" alt="حساب‌وکتاب روزانه"></a><br>
-<strong>حساب‌وکتاب روزانه</strong><br>
-حسابداری روزانه درآمد و هزینه با تقویم جلالی/میلادی، گزارش و جابه‌جایی ریال/تومان.<br>
-<a href="https://hesab.shayanmonavari.ir">دمو</a>
+<a href="https://myket.ir/app/com.shm.lock"><img src="https://portfolio.shayanmonavari.ir/shm-lock-icon.jpg" alt="Sh.M Lock icon" width="120"></a><br>
+<strong>Sh.M Lock</strong><br>
+Android app lock and privacy protection with PIN, biometrics, and a fake calculator.<br>
+<a href="https://myket.ir/app/com.shm.lock">Myket</a>
+</td>
+<td align="center" width="33%">
+<a href="https://myket.ir/app/com.shm.netspeedo"><img src="https://portfolio.shayanmonavari.ir/netspeedo-icon.jpg" alt="NetSpeedo icon" width="120"></a><br>
+<strong>NetSpeedo</strong><br>
+Android internet speed test and network tools, built with Kotlin.<br>
+<a href="https://myket.ir/app/com.shm.netspeedo">Myket</a>
+</td>
+<td align="center" width="33%">
+<a href="https://myket.ir/app/com.shm.devicemonitor"><img src="https://portfolio.shayanmonavari.ir/device-monitor-icon.png" alt="Sh.M Device Monitor icon" width="120"></a><br>
+<strong>Sh.M Device Monitor</strong><br>
+Android hardware and network monitoring for CPU, RAM, battery, and storage.<br>
+<a href="https://myket.ir/app/com.shm.devicemonitor">Myket</a>
 </td>
 </tr>
 </table>
 
 ## Sh.M
 
-**Sh.M** is the parent brand behind these products. LiveDub, SitePulse, SiteWatch, Network &amp; IT Suite, Control, SubWatch, and Daily Accounting are developed under one name, with a shared focus on practical tools, simple installation, complete documentation, and bilingual Persian/English interfaces.
+**Sh.M** is the parent brand behind these products. LiveDub, SitePulse, SiteWatch, Network &amp; IT Suite, Control, SubWatch, Daily Accounting, Lock, NetSpeedo, and Device Monitor are developed under one name, with a shared focus on practical tools, simple installation, complete documentation, and bilingual Persian/English interfaces.
 
 
 ---
@@ -189,11 +207,39 @@ Daily income and expense accounting with Jalali/Gregorian calendars, reports, an
 <a href="https://subwatch.shayanmonavari.ir">دمو</a> · <a href="https://github.com/Shayanmonavari1388/Sh.M-SubWatch/releases">دانلود</a>
 </td>
 </tr>
+<tr>
+<td align="center" width="33%">
+<a href="https://hesab.shayanmonavari.ir"><img src="https://img.shields.io/badge/Sh.M-Daily_Accounting-0F766E?style=for-the-badge" alt="حساب‌وکتاب روزانه"></a><br>
+<strong>حساب‌وکتاب روزانه</strong><br>
+حسابداری روزانه درآمد و هزینه با تقویم جلالی/میلادی، گزارش و جابه‌جایی ریال/تومان.<br>
+<a href="https://hesab.shayanmonavari.ir">دمو</a>
+</td>
+</tr>
+<tr>
+<td align="center" width="33%">
+<a href="https://myket.ir/app/com.shm.lock"><img src="https://portfolio.shayanmonavari.ir/shm-lock-icon.jpg" alt="آیکون Sh.M Lock" width="120"></a><br>
+<strong>Sh.M Lock</strong><br>
+قفل برنامه و حریم خصوصی اندروید با PIN، بیومتریک و ماشین‌حساب مخفی.<br>
+<a href="https://myket.ir/app/com.shm.lock">مایکت</a>
+</td>
+<td align="center" width="33%">
+<a href="https://myket.ir/app/com.shm.netspeedo"><img src="https://portfolio.shayanmonavari.ir/netspeedo-icon.jpg" alt="آیکون NetSpeedo" width="120"></a><br>
+<strong>NetSpeedo</strong><br>
+تست سرعت اینترنت و ابزار شبکه اندروید با Kotlin.<br>
+<a href="https://myket.ir/app/com.shm.netspeedo">مایکت</a>
+</td>
+<td align="center" width="33%">
+<a href="https://myket.ir/app/com.shm.devicemonitor"><img src="https://portfolio.shayanmonavari.ir/device-monitor-icon.png" alt="آیکون Sh.M Device Monitor" width="120"></a><br>
+<strong>Sh.M Device Monitor</strong><br>
+پایش سخت‌افزار و شبکه اندروید؛ پردازنده، رم، باتری و حافظه.<br>
+<a href="https://myket.ir/app/com.shm.devicemonitor">مایکت</a>
+</td>
+</tr>
 </table>
 
 ## Sh.M
 
-**Sh.M** برند مادر این محصولات است. LiveDub، SitePulse، SiteWatch، Network &amp; IT Suite، Control، SubWatch و حساب‌وکتاب روزانه زیر یک نام توسعه داده می‌شوند؛ با تمرکز مشترک روی ابزار کاربردی، نصب ساده، مستندات کامل و رابط دوزبانه فارسی/انگلیسی.
+**Sh.M** برند مادر این محصولات است. LiveDub، SitePulse، SiteWatch، Network &amp; IT Suite، Control، SubWatch، حساب‌وکتاب روزانه، Lock، NetSpeedo و Device Monitor زیر یک نام توسعه داده می‌شوند؛ با تمرکز مشترک روی ابزار کاربردی، نصب ساده، مستندات کامل و رابط دوزبانه فارسی/انگلیسی.
 
 
 </div>
