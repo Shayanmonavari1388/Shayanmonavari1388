@@ -97,7 +97,7 @@ Windows system, gaming, and network utility.<br>
 <a href="https://github.com/Shayanmonavari1388/Sh.M-control/releases/latest">Download</a> · <a href="https://github.com/Shayanmonavari1388/Sh.M-control">Repository</a>
 </td>
 <td align="center" width="33%">
-<a href="https://subwatch.shayanmonavari.ir"><img src="https://img.shields.io/badge/Sh.M-SubWatch-D97706?style=for-the-badge" alt="Sh.M-SubWatch"></a><br>
+<a href="https://subwatch.shayanmonavari.ir"><img src="https://subwatch.shayanmonavari.ir/assets/icon.webp" alt="Sh.M-SubWatch icon" width="120"></a><br>
 <strong>Sh.M-SubWatch</strong><br>
 Subscription and software-cost manager for Windows and Linux, with renewal alerts.<br>
 <a href="https://subwatch.shayanmonavari.ir">Demo</a> · <a href="https://github.com/Shayanmonavari1388/Sh.M-SubWatch/releases">Download</a>
@@ -201,7 +201,7 @@ Android hardware and network monitoring for CPU, RAM, battery, and storage.<br>
 <a href="https://github.com/Shayanmonavari1388/Sh.M-control/releases/latest">دانلود</a> · <a href="https://github.com/Shayanmonavari1388/Sh.M-control">مخزن</a>
 </td>
 <td align="center" width="33%">
-<a href="https://subwatch.shayanmonavari.ir"><img src="https://img.shields.io/badge/Sh.M-SubWatch-D97706?style=for-the-badge" alt="Sh.M-SubWatch"></a><br>
+<a href="https://subwatch.shayanmonavari.ir"><img src="https://subwatch.shayanmonavari.ir/assets/icon.webp" alt="Sh.M-SubWatch icon" width="120"></a><br>
 <strong>Sh.M-SubWatch</strong><br>
 مدیریت اشتراک‌ها و هزینه‌های نرم‌افزاری با هشدار تمدید.<br>
 <a href="https://subwatch.shayanmonavari.ir">دمو</a> · <a href="https://github.com/Shayanmonavari1388/Sh.M-SubWatch/releases">دانلود</a>
