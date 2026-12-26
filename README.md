@@ -40,7 +40,7 @@ I build practical web, network, and desktop software under **Sh.M** — tools th
 | **[Sh.M SitePulse](https://github.com/Shayanmonavari1388/shm-sitepulse)** | Website health, SSL, security-header, and SEO monitoring with alerts, periodic checks, and daily reports | `v0.5.0` | [Live site](https://shayanmonavari1388.github.io/shm-sitepulse/) · [Releases](https://github.com/Shayanmonavari1388/shm-sitepulse/releases) |
 | **[Sh.M SiteWatch](https://watch.shayanmonavari.ir)** | Public cloud website monitoring on Cloudflare Workers with a unified Sh.M account | `Live` | [Open app](https://watch.shayanmonavari.ir) |
 | **[Sh.M-SubWatch](https://github.com/Shayanmonavari1388/Sh.M-SubWatch)** | Subscription and software-cost manager for Windows and Linux, with renewal alerts | `v0.1.0` | [Web app](https://subwatch.shayanmonavari.ir) · [Releases](https://github.com/Shayanmonavari1388/Sh.M-SubWatch/releases) |
-| **[Sh.M Daily Accounting](https://daftar.shayanmonavari.ir)** | Daily income and expense accounting with Jalali/Gregorian calendars, reports, and Rial/Toman switching | `Live` | [Open app](https://daftar.shayanmonavari.ir) |
+| **[Sh.M Daily Accounting](https://hesab.shayanmonavari.ir)** | Daily income and expense accounting with Jalali/Gregorian calendars, reports, and Rial/Toman switching | `Live` | [Open app](https://hesab.shayanmonavari.ir) |
 | **[Sh.M Network & IT Suite](https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite)** | Modular desktop workstation for network diagnostics, DNS, TLS, and IT administration | `v3.3.1` | [Releases](https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite/releases/latest) |
 | **[Sh.M Control](https://github.com/Shayanmonavari1388/Sh.M-control)** | Windows system, gaming, and network utility | `v1.1.0` | [Releases](https://github.com/Shayanmonavari1388/Sh.M-control/releases/latest) |
 | **[WordPress on Railway](https://github.com/Shayanmonavari1388/wordpress_railway-)** | Ready-to-deploy WordPress on Railway with MySQL and persistent storage | `WP 7.2.0 / PHP 8.4` | [Deploy guide](https://github.com/Shayanmonavari1388/wordpress_railway-#readme) |
@@ -99,18 +99,18 @@ Subscription and software-cost manager for Windows and Linux, with renewal alert
 </tr>
 <tr>
 <td align="center" width="33%">
-<a href="https://daftar.shayanmonavari.ir"><img src="https://img.shields.io/badge/Sh.M-Daily_Accounting-0F766E?style=for-the-badge" alt="Sh.M Daily Accounting"></a><br>
+<a href="https://hesab.shayanmonavari.ir"><img src="https://img.shields.io/badge/Sh.M-Daily_Accounting-0F766E?style=for-the-badge" alt="Sh.M Daily Accounting"></a><br>
 <strong>Sh.M Daily Accounting</strong><br>
 Daily income and expense accounting with Jalali/Gregorian calendars, reports, and Rial/Toman switching.<br>
-<a href="https://daftar.shayanmonavari.ir">Demo</a>
+<a href="https://hesab.shayanmonavari.ir">Demo</a>
 </td>
 </tr>
 <tr>
 <td align="center" width="33%">
-<a href="https://daftar.shayanmonavari.ir"><img src="https://img.shields.io/badge/Sh.M-Daily_Accounting-0F766E?style=for-the-badge" alt="حساب‌وکتاب روزانه"></a><br>
+<a href="https://hesab.shayanmonavari.ir"><img src="https://img.shields.io/badge/Sh.M-Daily_Accounting-0F766E?style=for-the-badge" alt="حساب‌وکتاب روزانه"></a><br>
 <strong>حساب‌وکتاب روزانه</strong><br>
 حسابداری روزانه درآمد و هزینه با تقویم جلالی/میلادی، گزارش و جابه‌جایی ریال/تومان.<br>
-<a href="https://daftar.shayanmonavari.ir">دمو</a>
+<a href="https://hesab.shayanmonavari.ir">دمو</a>
 </td>
 </tr>
 </table>
@@ -141,7 +141,7 @@ Daily income and expense accounting with Jalali/Gregorian calendars, reports, an
 | **[Sh.M SitePulse](https://github.com/Shayanmonavari1388/shm-sitepulse)** | مانیتورینگ سلامت، SSL، هدرهای امنیتی و سئوی سایت با هشدار و گزارش روزانه | `v0.5.0` | [سایت زنده](https://shayanmonavari1388.github.io/shm-sitepulse/) |
 | **[Sh.M SiteWatch](https://watch.shayanmonavari.ir)** | پایش عمومی سایت روی Cloudflare Workers با حساب یکپارچه Sh.M | `زنده` | [باز کردن برنامه](https://watch.shayanmonavari.ir) |
 | **[Sh.M-SubWatch](https://github.com/Shayanmonavari1388/Sh.M-SubWatch)** | مدیریت اشتراک‌ها و هزینه‌های نرم‌افزاری با هشدار تمدید | `v0.1.0` | [نسخه وب](https://subwatch.shayanmonavari.ir) |
-| **[حساب‌وکتاب روزانه](https://daftar.shayanmonavari.ir)** | حسابداری روزانه درآمد و هزینه با تقویم جلالی/میلادی، گزارش و جابه‌جایی ریال/تومان | `زنده` | [باز کردن برنامه](https://daftar.shayanmonavari.ir) |
+| **[حساب‌وکتاب روزانه](https://hesab.shayanmonavari.ir)** | حسابداری روزانه درآمد و هزینه با تقویم جلالی/میلادی، گزارش و جابه‌جایی ریال/تومان | `زنده` | [باز کردن برنامه](https://hesab.shayanmonavari.ir) |
 | **[Sh.M Network & IT Suite](https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite)** | ایستگاه کاری دسکتاپ ماژولار برای عیب‌یابی شبکه، DNS و TLS | `v3.3.1` | [نسخه‌ها](https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite/releases/latest) |
 | **[Sh.M Control](https://github.com/Shayanmonavari1388/Sh.M-control)** | ابزار ویندوزی مدیریت سیستم، بازی و شبکه | `v1.1.0` | [نسخه‌ها](https://github.com/Shayanmonavari1388/Sh.M-control/releases/latest) |
 | **[WordPress on Railway](https://github.com/Shayanmonavari1388/wordpress_railway-)** | اجرای آماده وردپرس روی Railway با MySQL و فضای ماندگار | `WP 7.2.0 / PHP 8.4` | [راهنمای استقرار](https://github.com/Shayanmonavari1388/wordpress_railway-#readme) |
