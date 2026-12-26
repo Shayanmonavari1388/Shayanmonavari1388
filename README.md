@@ -8,6 +8,9 @@ Practical web, network, and desktop tools — built to be installed and used.
 
 [![Website](https://img.shields.io/badge/Website-shayanmonavari.ir-0b0d14?style=for-the-badge&logo=googlechrome&logoColor=white)](https://shayanmonavari.ir)
 [![GitHub](https://img.shields.io/badge/GitHub-Shayanmonavari1388-0b0d14?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shayanmonavari1388)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-shayanmonavari-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shayanmonavari)
+[![Telegram](https://img.shields.io/badge/Telegram-Theshayanmonavari-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Theshayanmonavari)
+[![Instagram](https://img.shields.io/badge/Instagram-theshayanmonavari-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/theshayanmonavari)
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
