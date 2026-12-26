@@ -143,20 +143,6 @@ Android hardware and network monitoring for CPU, RAM, battery, and storage.<br>
 | **Web** | HTML/CSS/JavaScript · WordPress · Cloudflare Pages/Workers · Docker |
 | **Focus** | Networking · DNS/TLS diagnostics · website SEO and monitoring · applied security · Persian/English interfaces |
 
-## Releases and download stats
-
-Real GitHub release-asset download counts, checked on 26 December 2026. GitHub does not count source-code ZIP downloads in these numbers, and web apps have no release assets, so this table is a floor, not a user count.
-
-| Project | Releases | Latest | Release-asset downloads |
-| --- | :---: | :---: | :---: |
-| [Sh.M SitePulse](https://github.com/Shayanmonavari1388/shm-sitepulse/releases) | 5 | `v0.5.0` | 1 |
-| [Sh.M Network & IT Suite](https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite/releases) | 2 | `v3.3.1` | 5 |
-| [Sh.M LiveDub](https://github.com/Shayanmonavari1388/shm-livdub/releases) | 1 | `V1` | 2 |
-| [Sh.M-SubWatch](https://github.com/Shayanmonavari1388/Sh.M-SubWatch/releases) | 2 | `v0.1.1` | 3 |
-| [Sh.M Control](https://github.com/Shayanmonavari1388/Sh.M-control/releases) | 1 | `v1.1.0` | 2 |
-| [Sh.M SiteWatch](https://github.com/Shayanmonavari1388/shm-sitewatch) | 0 | Live web app | — |
-| [WordPress on Railway](https://github.com/Shayanmonavari1388/wordpress_railway-) | 0 | Deploy template | — |
-| **Total** | **11** | | **13** |
 
 ## Architecture, testing, and security
 
@@ -173,7 +159,7 @@ Real GitHub release-asset download counts, checked on 26 December 2026. GitHub d
 
 **Security practices:** public-URL checks in SitePulse and SiteWatch block private, localhost, link-local, and metadata addresses (SSRF protection, including redirect targets in SiteWatch); cloud products isolate every user's data by account; tokens and passwords are read from environment variables or Cloudflare secrets, never committed to source or printed in output; desktop data stays in local SQLite.
 
-**Real usage, stated honestly:** SiteWatch, SubWatch, and Daily Accounting are live public web apps anyone can register for and use, and the download table above is the verified public download signal so far. No user-count claims are made here.
+**Real usage, stated honestly:** SiteWatch, SubWatch, and Daily Accounting are live public web apps anyone can register for and use. No user-count claims are made here.
 
 ## Sh.M Roadmap
 
@@ -298,20 +284,6 @@ Real GitHub release-asset download counts, checked on 26 December 2026. GitHub d
 </tr>
 </table>
 
-## نسخه‌ها و آمار دانلود
-
-عددهای واقعی دانلود فایل‌های Release گیت‌هاب، بررسی‌شده در ۲۶ دسامبر ۲۰۲۶. دانلود ZIP سورس در این عددها شمرده نمی‌شود و برنامه‌های وب فایل Release ندارند؛ پس این جدول کفِ دانلود است، نه تعداد کاربر.
-
-| پروژه | تعداد نسخه | آخرین نسخه | دانلود فایل‌های Release |
-| --- | :---: | :---: | :---: |
-| [Sh.M SitePulse](https://github.com/Shayanmonavari1388/shm-sitepulse/releases) | ۵ | `v0.5.0` | ۱ |
-| [Sh.M Network & IT Suite](https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite/releases) | ۲ | `v3.3.1` | ۵ |
-| [Sh.M LiveDub](https://github.com/Shayanmonavari1388/shm-livdub/releases) | ۱ | `V1` | ۲ |
-| [Sh.M-SubWatch](https://github.com/Shayanmonavari1388/Sh.M-SubWatch/releases) | ۲ | `v0.1.1` | ۳ |
-| [Sh.M Control](https://github.com/Shayanmonavari1388/Sh.M-control/releases) | ۱ | `v1.1.0` | ۲ |
-| [Sh.M SiteWatch](https://github.com/Shayanmonavari1388/shm-sitewatch) | ۰ | برنامه‌ی وب زنده | — |
-| [WordPress on Railway](https://github.com/Shayanmonavari1388/wordpress_railway-) | ۰ | قالب استقرار | — |
-| **مجموع** | **۱۱** | | **۱۳** |
 
 ## معماری، تست و امنیت
 
@@ -328,7 +300,7 @@ Real GitHub release-asset download counts, checked on 26 December 2026. GitHub d
 
 **رویه‌های امنیتی:** چک‌های نشانی عمومی در SitePulse و SiteWatch آدرس‌های خصوصی، localhost، link-local و metadata را مسدود می‌کنند (محافظت SSRF، در SiteWatch شامل مقصد redirectها)؛ محصولات ابری داده‌ی هر کاربر را بر اساس حساب جدا می‌کنند؛ توکن و رمز فقط از متغیر محیطی یا secret کلودفلر خوانده می‌شود و هرگز در سورس یا خروجی نمی‌آید؛ داده‌ی دسکتاپ در SQLite محلی می‌ماند.
 
-**استفاده‌ی واقعی، صادقانه:** SiteWatch و SubWatch و حساب‌وکتاب روزانه برنامه‌های وب عمومی و زنده‌اند که هر کسی می‌تواند در آن‌ها ثبت‌نام کند و استفاده کند، و جدول دانلود بالا سیگنال دانلود عمومیِ تأییدشده تا امروز است. اینجا هیچ ادعایی درباره‌ی تعداد کاربر نمی‌شود.
+**استفاده‌ی واقعی، صادقانه:** SiteWatch و SubWatch و حساب‌وکتاب روزانه برنامه‌های وب عمومی و زنده‌اند که هر کسی می‌تواند در آن‌ها ثبت‌نام کند و استفاده کند. اینجا هیچ ادعایی درباره‌ی تعداد کاربر نمی‌شود.
 
 ## نقشه راه Sh.M
 
