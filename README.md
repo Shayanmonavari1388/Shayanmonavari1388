@@ -23,6 +23,7 @@ I build practical web, network, and desktop software under **Sh.M**. I focus on 
 | Project | What it does | Version | Try it |
 | --- | --- | --- | --- |
 | [Sh.M SitePulse](https://github.com/Shayanmonavari1388/shm-sitepulse) | Website health, SSL, security-header, and SEO monitoring with alerts, periodic checks, and daily reports | v0.5.0 | [Live site](https://shayanmonavari1388.github.io/shm-sitepulse/) · [Releases](https://github.com/Shayanmonavari1388/shm-sitepulse/releases) |
+| [Sh.M LiveDub](https://github.com/Shayanmonavari1388/shm-livdub) | Live AI dubbing for Chrome tabs, video files, and Android | v1.1.6 | [Live site](https://shayanmonavari1388.github.io/shm-livdub/) |
 | [Sh.M SiteWatch](https://watch.shayanmonavari.ir) | Public cloud website monitoring on Cloudflare Workers with a unified Sh.M account | Live | [Open app](https://watch.shayanmonavari.ir) |
 | [Sh.M-SubWatch](https://github.com/Shayanmonavari1388/Sh.M-SubWatch) | Subscription and software-cost manager for Windows and Linux, with renewal alerts | v0.1.0 | [Web app](https://shayanmonavari1388.github.io/Sh.M-SubWatch/) · [Releases](https://github.com/Shayanmonavari1388/Sh.M-SubWatch/releases) |
 | [Sh.M Network & IT Suite](https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite) | Modular desktop workstation for network diagnostics, DNS, TLS, and IT administration | v3.3.1 | [Releases](https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite/releases/latest) |
@@ -62,6 +63,7 @@ I build practical web, network, and desktop software under **Sh.M**. I focus on 
 | پروژه | کاربرد | نسخه | لینک |
 | --- | --- | --- | --- |
 | [Sh.M SitePulse](https://github.com/Shayanmonavari1388/shm-sitepulse) | مانیتورینگ سلامت، SSL، هدرهای امنیتی و سئوی سایت با هشدار و گزارش روزانه | v0.5.0 | [سایت زنده](https://shayanmonavari1388.github.io/shm-sitepulse/) |
+| [Sh.M LiveDub](https://github.com/Shayanmonavari1388/shm-livdub) | دوبله زنده با هوش مصنوعی برای تب‌های کروم، فایل‌های ویدیویی و اندروید | v1.1.6 | [سایت زنده](https://shayanmonavari1388.github.io/shm-livdub/) |
 | [Sh.M SiteWatch](https://watch.shayanmonavari.ir) | پایش عمومی سایت روی Cloudflare Workers با حساب یکپارچه Sh.M | زنده | [باز کردن برنامه](https://watch.shayanmonavari.ir) |
 | [Sh.M-SubWatch](https://github.com/Shayanmonavari1388/Sh.M-SubWatch) | مدیریت اشتراک‌ها و هزینه‌های نرم‌افزاری با هشدار تمدید | v0.1.0 | [نسخه وب](https://shayanmonavari1388.github.io/Sh.M-SubWatch/) |
 | [Sh.M Network & IT Suite](https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite) | ایستگاه کاری دسکتاپ ماژولار برای عیب‌یابی شبکه، DNS و TLS | v3.3.1 | [نسخه‌ها](https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite/releases/latest) |
