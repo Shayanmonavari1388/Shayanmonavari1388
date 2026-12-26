@@ -26,7 +26,9 @@ Designing, building, and shipping practical software products for web, desktop, 
 
 ## About me
 
-I build practical software under **Sh.M**: simple to install, fully documented, and bilingual in Persian (RTL) and English. Product site: [shm.shayanmonavari.ir](https://shm.shayanmonavari.ir/).
+I build practical software products under Sh.M, focused on simplicity, reliable functionality, clear documentation, and bilingual Persian (RTL) and English support.
+
+[Personal website](https://shayanmonavari.ir) · [Product platform](https://shm.shayanmonavari.ir/) · [GitHub](https://github.com/Shayanmonavari1388)
 
 | | |
 | --- | --- |
