@@ -2,28 +2,17 @@
 
 # Shayan Monavari
 
-### Software developer · **Sh.M**
+**Software developer · Sh.M**
 
 Practical web, network, and desktop tools — built to be installed and used.
 
-[![Website](https://img.shields.io/badge/Website-shayanmonavari.ir-0b0d14?style=for-the-badge&logo=googlechrome&logoColor=white)](https://shayanmonavari.ir)
-[![GitHub](https://img.shields.io/badge/GitHub-Shayanmonavari1388-0b0d14?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shayanmonavari1388)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-shayanmonavari-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shayanmonavari)
-[![Telegram](https://img.shields.io/badge/Telegram-Theshayanmonavari-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Theshayanmonavari)
-[![Instagram](https://img.shields.io/badge/Instagram-theshayanmonavari-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/theshayanmonavari)
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
+[![Website](https://img.shields.io/badge/Website-shayanmonavari.ir-111827?style=flat-square&logo=googlechrome&logoColor=white)](https://shayanmonavari.ir)
+[![GitHub](https://img.shields.io/badge/GitHub-Shayanmonavari1388-111827?style=flat-square&logo=github&logoColor=white)](https://github.com/Shayanmonavari1388)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-shayanmonavari-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shayanmonavari)
+[![Telegram](https://img.shields.io/badge/Telegram-Theshayanmonavari-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/Theshayanmonavari)
+[![Instagram](https://img.shields.io/badge/Instagram-theshayanmonavari-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/theshayanmonavari)
 
 </div>
-
----
 
 ## About me
 
