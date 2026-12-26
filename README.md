@@ -64,7 +64,7 @@ Live AI dubbing for Chrome tabs, video files, and Android.<br>
 <a href="https://shayanmonavari1388.github.io/shm-livdub/">Demo</a> · <a href="https://github.com/Shayanmonavari1388/shm-livdub">Repository</a>
 </td>
 <td align="center" width="33%">
-<a href="https://shayanmonavari1388.github.io/shm-sitepulse/"><img src="https://img.shields.io/badge/Sh.M-SitePulse-0F766E?style=for-the-badge" alt="Sh.M SitePulse"></a><br>
+<a href="https://shayanmonavari1388.github.io/shm-sitepulse/"><img src="https://shm-sitepulse-api.shayanmonavary1404.workers.dev/assets/icon.webp" alt="Sh.M SitePulse icon" width="120"></a><br>
 <strong>Sh.M SitePulse</strong><br>
 Website health, SSL, security-header, and SEO monitoring with alerts and daily reports.<br>
 <a href="https://shayanmonavari1388.github.io/shm-sitepulse/">Demo</a> · <a href="https://github.com/Shayanmonavari1388/shm-sitepulse/releases">Download</a>
@@ -139,7 +139,7 @@ Subscription and software-cost manager for Windows and Linux, with renewal alert
 <a href="https://shayanmonavari1388.github.io/shm-livdub/">دمو</a> · <a href="https://github.com/Shayanmonavari1388/shm-livdub">مخزن</a>
 </td>
 <td align="center" width="33%">
-<a href="https://shayanmonavari1388.github.io/shm-sitepulse/"><img src="https://img.shields.io/badge/Sh.M-SitePulse-0F766E?style=for-the-badge" alt="Sh.M SitePulse"></a><br>
+<a href="https://shayanmonavari1388.github.io/shm-sitepulse/"><img src="https://shm-sitepulse-api.shayanmonavary1404.workers.dev/assets/icon.webp" alt="Sh.M SitePulse icon" width="120"></a><br>
 <strong>Sh.M SitePulse</strong><br>
 مانیتورینگ سلامت، SSL، هدرهای امنیتی و سئوی سایت با هشدار و گزارش روزانه.<br>
 <a href="https://shayanmonavari1388.github.io/shm-sitepulse/">دمو</a> · <a href="https://github.com/Shayanmonavari1388/shm-sitepulse/releases">دانلود</a>
