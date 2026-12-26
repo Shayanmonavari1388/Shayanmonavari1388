@@ -38,7 +38,7 @@ I build practical software products under Sh.M, focused on simplicity, reliable 
 <a href="https://shayanmonavari1388.github.io/shm-sitepulse/"><img src="https://shm-sitepulse-api.shayanmonavary1404.workers.dev/assets/icon.webp" alt="Sh.M SitePulse icon" width="120"></a><br>
 <strong>Sh.M SitePulse</strong><br>
 Website health, SSL, security-header, and SEO monitoring with alerts and daily reports.<br>
-<a href="https://shayanmonavari1388.github.io/shm-sitepulse/">Demo</a> · <a href="https://github.com/Shayanmonavari1388/shm-sitepulse/releases">Download</a> · <a href="https://github.com/Shayanmonavari1388/shm-sitepulse">Repository</a>
+<a href="https://shayanmonavari1388.github.io/shm-sitepulse/">مشاهده</a> · <a href="https://github.com/Shayanmonavari1388/shm-sitepulse/releases">Download</a> · <a href="https://github.com/Shayanmonavari1388/shm-sitepulse">Repository</a>
 </td>
 <td align="center" width="33%">
 <a href="https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite/releases/latest"><img src="https://raw.githubusercontent.com/Shayanmonavari1388/ShM-Network-IT-Suite/main/resources/icons/app.png" alt="Sh.M Network and IT Suite icon" width="120"></a><br>
@@ -50,7 +50,15 @@ Modular desktop workstation for network diagnostics, DNS, TLS, and IT administra
 <a href="https://shayanmonavari1388.github.io/shm-livdub/"><img src="https://raw.githubusercontent.com/Shayanmonavari1388/shm-livdub/main/docs/assets/icon.png" alt="Sh.M LiveDub icon" width="120"></a><br>
 <strong>Sh.M LiveDub</strong><br>
 Live dubbing for Chrome tabs, video files, and Android.<br>
-<a href="https://shayanmonavari1388.github.io/shm-livdub/">Demo</a> · <a href="https://github.com/Shayanmonavari1388/shm-livdub">Repository</a> · <a href="https://github.com/Shayanmonavari1388/shm-livdub#screenshots">Screenshots</a>
+<a href="https://shayanmonavari1388.github.io/shm-livdub/">مشاهده</a> · <a href="https://github.com/Shayanmonavari1388/shm-livdub">Repository</a> · <a href="https://github.com/Shayanmonavari1388/shm-livdub#screenshots">Screenshots</a>
+</td>
+</tr>
+<tr>
+<td align="center" width="33%">
+<a href="https://hesab.shayanmonavari.ir"><img src="https://shm-sitepulse-api.shayanmonavary1404.workers.dev/assets/accounting-icon.webp" alt="Web Accounting Software icon" width="120"></a><br>
+<strong>Web Accounting Software</strong><br>
+Daily income and expense accounting with Jalali/Gregorian calendars, reports, and Rial/Toman switching.<br>
+<a href="https://hesab.shayanmonavari.ir">مشاهده</a>
 </td>
 </tr>
 </table>
@@ -60,22 +68,16 @@ Live dubbing for Chrome tabs, video files, and Android.<br>
 <table>
 <tr>
 <td align="center" width="33%">
-<a href="https://hesab.shayanmonavari.ir"><img src="https://shm-sitepulse-api.shayanmonavary1404.workers.dev/assets/accounting-icon.webp" alt="Sh.M Daily Accounting icon" width="120"></a><br>
-<strong>Sh.M Daily Accounting</strong><br>
-Daily income and expense accounting with Jalali/Gregorian calendars, reports, and Rial/Toman switching.<br>
-<a href="https://hesab.shayanmonavari.ir">Demo</a>
-</td>
-<td align="center" width="33%">
 <a href="https://watch.shayanmonavari.ir"><img src="https://watch.shayanmonavari.ir/assets/icon.webp" alt="Sh.M SiteWatch icon" width="120"></a><br>
 <strong>Sh.M SiteWatch</strong><br>
 Public cloud website monitoring on Cloudflare Workers with a unified Sh.M account.<br>
-<a href="https://watch.shayanmonavari.ir">Demo</a> · <a href="https://github.com/Shayanmonavari1388/shm-sitewatch">Repository</a>
+<a href="https://watch.shayanmonavari.ir">مشاهده</a> · <a href="https://github.com/Shayanmonavari1388/shm-sitewatch">Repository</a>
 </td>
 <td align="center" width="33%">
 <a href="https://subwatch.shayanmonavari.ir"><img src="https://subwatch.shayanmonavari.ir/assets/icon.webp" alt="Sh.M-SubWatch icon" width="120"></a><br>
 <strong>Sh.M-SubWatch</strong><br>
 Subscription and software-cost manager for Windows, Linux, and the web, with renewal alerts.<br>
-<a href="https://subwatch.shayanmonavari.ir">Demo</a> · <a href="https://github.com/Shayanmonavari1388/Sh.M-SubWatch/releases">Download</a>
+<a href="https://subwatch.shayanmonavari.ir">مشاهده</a> · <a href="https://github.com/Shayanmonavari1388/Sh.M-SubWatch/releases">Download</a>
 </td>
 </tr>
 <tr>
@@ -138,7 +140,7 @@ Python/JavaScript/TypeScript/PHP/Kotlin; PySide6 desktop apps with local SQLite;
 <a href="https://shayanmonavari1388.github.io/shm-sitepulse/"><img src="https://shm-sitepulse-api.shayanmonavary1404.workers.dev/assets/icon.webp" alt="Sh.M SitePulse icon" width="120"></a><br>
 <strong>Sh.M SitePulse</strong><br>
 مانیتورینگ سلامت، SSL، هدرهای امنیتی و سئوی سایت با هشدار و گزارش روزانه.<br>
-<a href="https://shayanmonavari1388.github.io/shm-sitepulse/">دمو</a> · <a href="https://github.com/Shayanmonavari1388/shm-sitepulse/releases">دانلود</a> · <a href="https://github.com/Shayanmonavari1388/shm-sitepulse">مخزن</a>
+<a href="https://shayanmonavari1388.github.io/shm-sitepulse/">مشاهده</a> · <a href="https://github.com/Shayanmonavari1388/shm-sitepulse/releases">دانلود</a> · <a href="https://github.com/Shayanmonavari1388/shm-sitepulse">مخزن</a>
 </td>
 <td align="center" width="33%">
 <a href="https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite/releases/latest"><img src="https://raw.githubusercontent.com/Shayanmonavari1388/ShM-Network-IT-Suite/main/resources/icons/app.png" alt="Sh.M Network and IT Suite icon" width="120"></a><br>
@@ -150,7 +152,15 @@ Python/JavaScript/TypeScript/PHP/Kotlin; PySide6 desktop apps with local SQLite;
 <a href="https://shayanmonavari1388.github.io/shm-livdub/"><img src="https://raw.githubusercontent.com/Shayanmonavari1388/shm-livdub/main/docs/assets/icon.png" alt="Sh.M LiveDub icon" width="120"></a><br>
 <strong>Sh.M LiveDub</strong><br>
 دوبله زنده برای تب‌های کروم، فایل‌های ویدیویی و اندروید.<br>
-<a href="https://shayanmonavari1388.github.io/shm-livdub/">دمو</a> · <a href="https://github.com/Shayanmonavari1388/shm-livdub">مخزن</a> · <a href="https://github.com/Shayanmonavari1388/shm-livdub#screenshots">اسکرین‌شات‌ها</a>
+<a href="https://shayanmonavari1388.github.io/shm-livdub/">مشاهده</a> · <a href="https://github.com/Shayanmonavari1388/shm-livdub">مخزن</a> · <a href="https://github.com/Shayanmonavari1388/shm-livdub#screenshots">اسکرین‌شات‌ها</a>
+</td>
+</tr>
+<tr>
+<td align="center" width="33%">
+<a href="https://hesab.shayanmonavari.ir"><img src="https://shm-sitepulse-api.shayanmonavary1404.workers.dev/assets/accounting-icon.webp" alt="نرم‌افزار حسابداری تحت وب icon" width="120"></a><br>
+<strong>نرم‌افزار حسابداری تحت وب</strong><br>
+حسابداری روزانه درآمد و هزینه با تقویم جلالی/میلادی، گزارش و جابه‌جایی ریال/تومان.<br>
+<a href="https://hesab.shayanmonavari.ir">مشاهده</a>
 </td>
 </tr>
 </table>
@@ -160,22 +170,16 @@ Python/JavaScript/TypeScript/PHP/Kotlin; PySide6 desktop apps with local SQLite;
 <table>
 <tr>
 <td align="center" width="33%">
-<a href="https://hesab.shayanmonavari.ir"><img src="https://shm-sitepulse-api.shayanmonavary1404.workers.dev/assets/accounting-icon.webp" alt="حساب‌وکتاب روزانه icon" width="120"></a><br>
-<strong>حساب‌وکتاب روزانه</strong><br>
-حسابداری روزانه درآمد و هزینه با تقویم جلالی/میلادی، گزارش و جابه‌جایی ریال/تومان.<br>
-<a href="https://hesab.shayanmonavari.ir">دمو</a>
-</td>
-<td align="center" width="33%">
 <a href="https://watch.shayanmonavari.ir"><img src="https://watch.shayanmonavari.ir/assets/icon.webp" alt="Sh.M SiteWatch icon" width="120"></a><br>
 <strong>Sh.M SiteWatch</strong><br>
 پایش عمومی سایت روی Cloudflare Workers با حساب یکپارچه Sh.M.<br>
-<a href="https://watch.shayanmonavari.ir">دمو</a> · <a href="https://github.com/Shayanmonavari1388/shm-sitewatch">مخزن</a>
+<a href="https://watch.shayanmonavari.ir">مشاهده</a> · <a href="https://github.com/Shayanmonavari1388/shm-sitewatch">مخزن</a>
 </td>
 <td align="center" width="33%">
 <a href="https://subwatch.shayanmonavari.ir"><img src="https://subwatch.shayanmonavari.ir/assets/icon.webp" alt="Sh.M-SubWatch icon" width="120"></a><br>
 <strong>Sh.M-SubWatch</strong><br>
 مدیریت اشتراک‌ها و هزینه‌های نرم‌افزاری با هشدار تمدید.<br>
-<a href="https://subwatch.shayanmonavari.ir">دمو</a> · <a href="https://github.com/Shayanmonavari1388/Sh.M-SubWatch/releases">دانلود</a>
+<a href="https://subwatch.shayanmonavari.ir">مشاهده</a> · <a href="https://github.com/Shayanmonavari1388/Sh.M-SubWatch/releases">دانلود</a>
 </td>
 </tr>
 <tr>
