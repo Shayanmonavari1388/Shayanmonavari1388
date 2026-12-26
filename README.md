@@ -34,27 +34,27 @@ I build practical software products under Sh.M, focused on simplicity, reliable 
 
 <table>
 <tr>
-<td align="center" width="33%">
+<td align="center" width="50%">
 <a href="https://shayanmonavari1388.github.io/shm-sitepulse/"><img src="https://shm-sitepulse-api.shayanmonavary1404.workers.dev/assets/icon.webp" alt="Sh.M SitePulse icon" width="120"></a><br>
 <strong>Sh.M SitePulse</strong><br>
 Website health, SSL, security-header, and SEO monitoring with alerts and daily reports.<br>
 <a href="https://shayanmonavari1388.github.io/shm-sitepulse/">مشاهده</a> · <a href="https://github.com/Shayanmonavari1388/shm-sitepulse/releases">Download</a> · <a href="https://github.com/Shayanmonavari1388/shm-sitepulse">Repository</a>
 </td>
-<td align="center" width="33%">
+<td align="center" width="50%">
 <a href="https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite/releases/latest"><img src="https://raw.githubusercontent.com/Shayanmonavari1388/ShM-Network-IT-Suite/main/resources/icons/app.png" alt="Sh.M Network and IT Suite icon" width="120"></a><br>
 <strong>Sh.M Network &amp; IT Suite</strong><br>
 Modular desktop workstation for network diagnostics, DNS, TLS, and IT administration.<br>
 <a href="https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite/releases/latest">Download</a> · <a href="https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite">Repository</a>
 </td>
-<td align="center" width="33%">
+</tr>
+<tr>
+<td align="center" width="50%">
 <a href="https://shayanmonavari1388.github.io/shm-livdub/"><img src="https://raw.githubusercontent.com/Shayanmonavari1388/shm-livdub/main/docs/assets/icon.png" alt="Sh.M LiveDub icon" width="120"></a><br>
 <strong>Sh.M LiveDub</strong><br>
 Live dubbing for Chrome tabs, video files, and Android.<br>
 <a href="https://shayanmonavari1388.github.io/shm-livdub/">مشاهده</a> · <a href="https://github.com/Shayanmonavari1388/shm-livdub">Repository</a> · <a href="https://github.com/Shayanmonavari1388/shm-livdub#screenshots">Screenshots</a>
 </td>
-</tr>
-<tr>
-<td align="center" width="33%">
+<td align="center" width="50%">
 <a href="https://hesab.shayanmonavari.ir"><img src="https://shm-sitepulse-api.shayanmonavary1404.workers.dev/assets/accounting-icon.webp" alt="Web Accounting Software icon" width="120"></a><br>
 <strong>Web Accounting Software</strong><br>
 Daily income and expense accounting with Jalali/Gregorian calendars, reports, and Rial/Toman switching.<br>
@@ -79,14 +79,19 @@ Public cloud website monitoring on Cloudflare Workers with a unified Sh.M accoun
 Subscription and software-cost manager for Windows, Linux, and the web, with renewal alerts.<br>
 <a href="https://subwatch.shayanmonavari.ir">مشاهده</a> · <a href="https://github.com/Shayanmonavari1388/Sh.M-SubWatch/releases">Download</a>
 </td>
-</tr>
-<tr>
 <td align="center" width="33%">
 <a href="https://github.com/Shayanmonavari1388/Sh.M-control/releases/latest"><img src="https://raw.githubusercontent.com/Shayanmonavari1388/Sh.M-control/main/resources/icons/app_icon_256.png" alt="Sh.M Control icon" width="120"></a><br>
 <strong>Sh.M Control</strong><br>
 Windows system, gaming, and network utility.<br>
 <a href="https://github.com/Shayanmonavari1388/Sh.M-control/releases/latest">Download</a> · <a href="https://github.com/Shayanmonavari1388/Sh.M-control">Repository</a>
 </td>
+</tr>
+</table>
+
+### Myket apps
+
+<table>
+<tr>
 <td align="center" width="33%">
 <a href="https://myket.ir/app/com.shm.lock"><img src="https://portfolio.shayanmonavari.ir/shm-lock-icon.jpg" alt="Sh.M Lock icon" width="120"></a><br>
 <strong>Sh.M Lock</strong><br>
@@ -99,8 +104,6 @@ Android app lock and privacy protection with PIN, biometrics, and a fake calcula
 Android internet speed test and network tools, built with Kotlin.<br>
 <a href="https://myket.ir/app/com.shm.netspeedo">Myket</a>
 </td>
-</tr>
-<tr>
 <td align="center" width="33%">
 <a href="https://myket.ir/app/com.shm.devicemonitor"><img src="https://portfolio.shayanmonavari.ir/device-monitor-icon.png" alt="Sh.M Device Monitor icon" width="120"></a><br>
 <strong>Sh.M Device Monitor</strong><br>
@@ -136,27 +139,27 @@ Python/JavaScript/TypeScript/PHP/Kotlin; PySide6 desktop apps with local SQLite;
 
 <table>
 <tr>
-<td align="center" width="33%">
+<td align="center" width="50%">
 <a href="https://shayanmonavari1388.github.io/shm-sitepulse/"><img src="https://shm-sitepulse-api.shayanmonavary1404.workers.dev/assets/icon.webp" alt="Sh.M SitePulse icon" width="120"></a><br>
 <strong>Sh.M SitePulse</strong><br>
 مانیتورینگ سلامت، SSL، هدرهای امنیتی و سئوی سایت با هشدار و گزارش روزانه.<br>
 <a href="https://shayanmonavari1388.github.io/shm-sitepulse/">مشاهده</a> · <a href="https://github.com/Shayanmonavari1388/shm-sitepulse/releases">دانلود</a> · <a href="https://github.com/Shayanmonavari1388/shm-sitepulse">مخزن</a>
 </td>
-<td align="center" width="33%">
+<td align="center" width="50%">
 <a href="https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite/releases/latest"><img src="https://raw.githubusercontent.com/Shayanmonavari1388/ShM-Network-IT-Suite/main/resources/icons/app.png" alt="Sh.M Network and IT Suite icon" width="120"></a><br>
 <strong>Sh.M Network &amp; IT Suite</strong><br>
 ایستگاه کاری دسکتاپ ماژولار برای عیب‌یابی شبکه، DNS و TLS.<br>
 <a href="https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite/releases/latest">دانلود</a> · <a href="https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite">مخزن</a>
 </td>
-<td align="center" width="33%">
+</tr>
+<tr>
+<td align="center" width="50%">
 <a href="https://shayanmonavari1388.github.io/shm-livdub/"><img src="https://raw.githubusercontent.com/Shayanmonavari1388/shm-livdub/main/docs/assets/icon.png" alt="Sh.M LiveDub icon" width="120"></a><br>
 <strong>Sh.M LiveDub</strong><br>
 دوبله زنده برای تب‌های کروم، فایل‌های ویدیویی و اندروید.<br>
 <a href="https://shayanmonavari1388.github.io/shm-livdub/">مشاهده</a> · <a href="https://github.com/Shayanmonavari1388/shm-livdub">مخزن</a> · <a href="https://github.com/Shayanmonavari1388/shm-livdub#screenshots">اسکرین‌شات‌ها</a>
 </td>
-</tr>
-<tr>
-<td align="center" width="33%">
+<td align="center" width="50%">
 <a href="https://hesab.shayanmonavari.ir"><img src="https://shm-sitepulse-api.shayanmonavary1404.workers.dev/assets/accounting-icon.webp" alt="نرم‌افزار حسابداری تحت وب icon" width="120"></a><br>
 <strong>نرم‌افزار حسابداری تحت وب</strong><br>
 حسابداری روزانه درآمد و هزینه با تقویم جلالی/میلادی، گزارش و جابه‌جایی ریال/تومان.<br>
@@ -181,14 +184,19 @@ Python/JavaScript/TypeScript/PHP/Kotlin; PySide6 desktop apps with local SQLite;
 مدیریت اشتراک‌ها و هزینه‌های نرم‌افزاری با هشدار تمدید.<br>
 <a href="https://subwatch.shayanmonavari.ir">مشاهده</a> · <a href="https://github.com/Shayanmonavari1388/Sh.M-SubWatch/releases">دانلود</a>
 </td>
-</tr>
-<tr>
 <td align="center" width="33%">
 <a href="https://github.com/Shayanmonavari1388/Sh.M-control/releases/latest"><img src="https://raw.githubusercontent.com/Shayanmonavari1388/Sh.M-control/main/resources/icons/app_icon_256.png" alt="Sh.M Control icon" width="120"></a><br>
 <strong>Sh.M Control</strong><br>
 ابزار ویندوزی مدیریت سیستم، بازی و شبکه.<br>
 <a href="https://github.com/Shayanmonavari1388/Sh.M-control/releases/latest">دانلود</a> · <a href="https://github.com/Shayanmonavari1388/Sh.M-control">مخزن</a>
 </td>
+</tr>
+</table>
+
+### اپ‌های مایکت
+
+<table>
+<tr>
 <td align="center" width="33%">
 <a href="https://myket.ir/app/com.shm.lock"><img src="https://portfolio.shayanmonavari.ir/shm-lock-icon.jpg" alt="Sh.M Lock icon" width="120"></a><br>
 <strong>Sh.M Lock</strong><br>
@@ -201,8 +209,6 @@ Python/JavaScript/TypeScript/PHP/Kotlin; PySide6 desktop apps with local SQLite;
 تست سرعت اینترنت و ابزار شبکه اندروید با Kotlin.<br>
 <a href="https://myket.ir/app/com.shm.netspeedo">مایکت</a>
 </td>
-</tr>
-<tr>
 <td align="center" width="33%">
 <a href="https://myket.ir/app/com.shm.devicemonitor"><img src="https://portfolio.shayanmonavari.ir/device-monitor-icon.png" alt="Sh.M Device Monitor icon" width="120"></a><br>
 <strong>Sh.M Device Monitor</strong><br>
