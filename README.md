@@ -39,7 +39,7 @@ I build practical web, network, and desktop software under **Sh.M** — tools th
 | **[Sh.M LiveDub](https://github.com/Shayanmonavari1388/shm-livdub)** | Live AI dubbing for Chrome tabs, video files, and Android | `v1.1.6` | [Live site](https://shayanmonavari1388.github.io/shm-livdub/) |
 | **[Sh.M SitePulse](https://github.com/Shayanmonavari1388/shm-sitepulse)** | Website health, SSL, security-header, and SEO monitoring with alerts, periodic checks, and daily reports | `v0.5.0` | [Live site](https://shayanmonavari1388.github.io/shm-sitepulse/) · [Releases](https://github.com/Shayanmonavari1388/shm-sitepulse/releases) |
 | **[Sh.M SiteWatch](https://watch.shayanmonavari.ir)** | Public cloud website monitoring on Cloudflare Workers with a unified Sh.M account | `Live` | [Open app](https://watch.shayanmonavari.ir) |
-| **[Sh.M-SubWatch](https://github.com/Shayanmonavari1388/Sh.M-SubWatch)** | Subscription and software-cost manager for Windows and Linux, with renewal alerts | `v0.1.0` | [Web app](https://shayanmonavari1388.github.io/Sh.M-SubWatch/) · [Releases](https://github.com/Shayanmonavari1388/Sh.M-SubWatch/releases) |
+| **[Sh.M-SubWatch](https://github.com/Shayanmonavari1388/Sh.M-SubWatch)** | Subscription and software-cost manager for Windows and Linux, with renewal alerts | `v0.1.0` | [Web app](https://subwatch.shayanmonavari.ir) · [Releases](https://github.com/Shayanmonavari1388/Sh.M-SubWatch/releases) |
 | **[Sh.M Network & IT Suite](https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite)** | Modular desktop workstation for network diagnostics, DNS, TLS, and IT administration | `v3.3.1` | [Releases](https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite/releases/latest) |
 | **[Sh.M Control](https://github.com/Shayanmonavari1388/Sh.M-control)** | Windows system, gaming, and network utility | `v1.1.0` | [Releases](https://github.com/Shayanmonavari1388/Sh.M-control/releases/latest) |
 | **[WordPress on Railway](https://github.com/Shayanmonavari1388/wordpress_railway-)** | Ready-to-deploy WordPress on Railway with MySQL and persistent storage | `WP 7.2.0 / PHP 8.4` | [Deploy guide](https://github.com/Shayanmonavari1388/wordpress_railway-#readme) |
@@ -90,10 +90,10 @@ Windows system, gaming, and network utility.<br>
 <a href="https://github.com/Shayanmonavari1388/Sh.M-control/releases/latest">Download</a> · <a href="https://github.com/Shayanmonavari1388/Sh.M-control">Repository</a>
 </td>
 <td align="center" width="33%">
-<a href="https://shayanmonavari1388.github.io/Sh.M-SubWatch/"><img src="https://img.shields.io/badge/Sh.M-SubWatch-D97706?style=for-the-badge" alt="Sh.M-SubWatch"></a><br>
+<a href="https://subwatch.shayanmonavari.ir"><img src="https://img.shields.io/badge/Sh.M-SubWatch-D97706?style=for-the-badge" alt="Sh.M-SubWatch"></a><br>
 <strong>Sh.M-SubWatch</strong><br>
 Subscription and software-cost manager for Windows and Linux, with renewal alerts.<br>
-<a href="https://shayanmonavari1388.github.io/Sh.M-SubWatch/">Demo</a> · <a href="https://github.com/Shayanmonavari1388/Sh.M-SubWatch/releases">Download</a>
+<a href="https://subwatch.shayanmonavari.ir">Demo</a> · <a href="https://github.com/Shayanmonavari1388/Sh.M-SubWatch/releases">Download</a>
 </td>
 </tr>
 </table>
@@ -123,7 +123,7 @@ Subscription and software-cost manager for Windows and Linux, with renewal alert
 | **[Sh.M LiveDub](https://github.com/Shayanmonavari1388/shm-livdub)** | دوبله زنده با هوش مصنوعی برای تب‌های کروم، فایل‌های ویدیویی و اندروید | `v1.1.6` | [سایت زنده](https://shayanmonavari1388.github.io/shm-livdub/) |
 | **[Sh.M SitePulse](https://github.com/Shayanmonavari1388/shm-sitepulse)** | مانیتورینگ سلامت، SSL، هدرهای امنیتی و سئوی سایت با هشدار و گزارش روزانه | `v0.5.0` | [سایت زنده](https://shayanmonavari1388.github.io/shm-sitepulse/) |
 | **[Sh.M SiteWatch](https://watch.shayanmonavari.ir)** | پایش عمومی سایت روی Cloudflare Workers با حساب یکپارچه Sh.M | `زنده` | [باز کردن برنامه](https://watch.shayanmonavari.ir) |
-| **[Sh.M-SubWatch](https://github.com/Shayanmonavari1388/Sh.M-SubWatch)** | مدیریت اشتراک‌ها و هزینه‌های نرم‌افزاری با هشدار تمدید | `v0.1.0` | [نسخه وب](https://shayanmonavari1388.github.io/Sh.M-SubWatch/) |
+| **[Sh.M-SubWatch](https://github.com/Shayanmonavari1388/Sh.M-SubWatch)** | مدیریت اشتراک‌ها و هزینه‌های نرم‌افزاری با هشدار تمدید | `v0.1.0` | [نسخه وب](https://subwatch.shayanmonavari.ir) |
 | **[Sh.M Network & IT Suite](https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite)** | ایستگاه کاری دسکتاپ ماژولار برای عیب‌یابی شبکه، DNS و TLS | `v3.3.1` | [نسخه‌ها](https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite/releases/latest) |
 | **[Sh.M Control](https://github.com/Shayanmonavari1388/Sh.M-control)** | ابزار ویندوزی مدیریت سیستم، بازی و شبکه | `v1.1.0` | [نسخه‌ها](https://github.com/Shayanmonavari1388/Sh.M-control/releases/latest) |
 | **[WordPress on Railway](https://github.com/Shayanmonavari1388/wordpress_railway-)** | اجرای آماده وردپرس روی Railway با MySQL و فضای ماندگار | `WP 7.2.0 / PHP 8.4` | [راهنمای استقرار](https://github.com/Shayanmonavari1388/wordpress_railway-#readme) |
@@ -165,10 +165,10 @@ Subscription and software-cost manager for Windows and Linux, with renewal alert
 <a href="https://github.com/Shayanmonavari1388/Sh.M-control/releases/latest">دانلود</a> · <a href="https://github.com/Shayanmonavari1388/Sh.M-control">مخزن</a>
 </td>
 <td align="center" width="33%">
-<a href="https://shayanmonavari1388.github.io/Sh.M-SubWatch/"><img src="https://img.shields.io/badge/Sh.M-SubWatch-D97706?style=for-the-badge" alt="Sh.M-SubWatch"></a><br>
+<a href="https://subwatch.shayanmonavari.ir"><img src="https://img.shields.io/badge/Sh.M-SubWatch-D97706?style=for-the-badge" alt="Sh.M-SubWatch"></a><br>
 <strong>Sh.M-SubWatch</strong><br>
 مدیریت اشتراک‌ها و هزینه‌های نرم‌افزاری با هشدار تمدید.<br>
-<a href="https://shayanmonavari1388.github.io/Sh.M-SubWatch/">دمو</a> · <a href="https://github.com/Shayanmonavari1388/Sh.M-SubWatch/releases">دانلود</a>
+<a href="https://subwatch.shayanmonavari.ir">دمو</a> · <a href="https://github.com/Shayanmonavari1388/Sh.M-SubWatch/releases">دانلود</a>
 </td>
 </tr>
 </table>
