@@ -30,147 +30,32 @@ I build practical software products under Sh.M, focused on simplicity, reliable 
 
 [Personal website](https://shayanmonavari.ir) · [Product platform](https://shm.shayanmonavari.ir/) · [GitHub](https://github.com/Shayanmonavari1388)
 
-| | |
-| --- | --- |
-| **Current focus** | Website health and SEO monitoring · network/IT tooling · bilingual desktop software |
-| **Website** | [shayanmonavari.ir](https://shayanmonavari.ir) |
-| **Sh.M** | [shm.shayanmonavari.ir](https://shm.shayanmonavari.ir/) |
-| **Roles** | Developer · Product Builder · Founder of Sh.M products |
-
 ## Main products
 
-Monitor your websites, run your network tools, and dub video live — three products you can download or open today.
-
-| Project | What it does | Version | Try it |
-| --- | --- | :---: | --- |
-| **[Sh.M SitePulse](https://github.com/Shayanmonavari1388/shm-sitepulse)** | Website health, SSL, security-header, and SEO monitoring with alerts, periodic checks, and daily reports | `v0.5.0` | [Live site](https://shayanmonavari1388.github.io/shm-sitepulse/) · [Releases](https://github.com/Shayanmonavari1388/shm-sitepulse/releases) |
-| **[Sh.M Network & IT Suite](https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite)** | Modular desktop workstation for network diagnostics, DNS, TLS, and IT administration | `v3.3.1` | [Releases](https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite/releases/latest) |
-| **[Sh.M LiveDub](https://github.com/Shayanmonavari1388/shm-livdub)** | Live dubbing for Chrome tabs, video files, and Android | `v1.1.6` | [Live site](https://shayanmonavari1388.github.io/shm-livdub/) · [Screenshots](https://github.com/Shayanmonavari1388/shm-livdub#screenshots) |
-
-<table>
-<tr>
-<td align="center" width="33%">
-<a href="https://shayanmonavari1388.github.io/shm-sitepulse/"><img src="https://shm-sitepulse-api.shayanmonavary1404.workers.dev/assets/icon.webp" alt="Sh.M SitePulse icon" width="120"></a><br>
-<strong>Sh.M SitePulse</strong><br>
-Website health, SSL, security-header, and SEO monitoring with alerts and daily reports.<br>
-<a href="https://shayanmonavari1388.github.io/shm-sitepulse/">Demo</a> · <a href="https://github.com/Shayanmonavari1388/shm-sitepulse/releases">Download</a> · <a href="https://github.com/Shayanmonavari1388/shm-sitepulse">Repository</a>
-</td>
-<td align="center" width="33%">
-<a href="https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite/releases/latest"><img src="https://raw.githubusercontent.com/Shayanmonavari1388/ShM-Network-IT-Suite/main/resources/icons/app.png" alt="Sh.M Network and IT Suite icon" width="120"></a><br>
-<strong>Sh.M Network &amp; IT Suite</strong><br>
-Modular desktop workstation for network diagnostics, DNS, TLS, and IT administration.<br>
-<a href="https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite/releases/latest">Download</a> · <a href="https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite">Repository</a>
-</td>
-<td align="center" width="33%">
-<a href="https://shayanmonavari1388.github.io/shm-livdub/"><img src="https://raw.githubusercontent.com/Shayanmonavari1388/shm-livdub/main/docs/assets/icon.png" alt="Sh.M LiveDub icon" width="120"></a><br>
-<strong>Sh.M LiveDub</strong><br>
-Live dubbing for Chrome tabs, video files, and Android.<br>
-<a href="https://shayanmonavari1388.github.io/shm-livdub/">Demo</a> · <a href="https://github.com/Shayanmonavari1388/shm-livdub">Repository</a> · <a href="https://github.com/Shayanmonavari1388/shm-livdub#screenshots">Screenshots</a>
-</td>
-</tr>
-</table>
+| Project | What it does | Try it |
+| --- | --- | --- |
+| **[Sh.M SitePulse](https://github.com/Shayanmonavari1388/shm-sitepulse)** `v0.5.0` | Website health, SSL, security-header, and SEO monitoring with alerts and daily reports | [Live site](https://shayanmonavari1388.github.io/shm-sitepulse/) · [Releases](https://github.com/Shayanmonavari1388/shm-sitepulse/releases) |
+| **[Sh.M Network & IT Suite](https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite)** `v3.3.1` | Modular desktop workstation for network diagnostics, DNS, TLS, and IT administration | [Releases](https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite/releases/latest) |
+| **[Sh.M LiveDub](https://github.com/Shayanmonavari1388/shm-livdub)** `v1.1.6` | Live dubbing for Chrome tabs, video files, and Android | [Live site](https://shayanmonavari1388.github.io/shm-livdub/) · [Screenshots](https://github.com/Shayanmonavari1388/shm-livdub#screenshots) |
 
 ## Secondary products
 
-| Project | What it does | Version | Try it |
-| --- | --- | :---: | --- |
-| **[Sh.M Daily Accounting](https://hesab.shayanmonavari.ir)** | Daily income and expense accounting with Jalali/Gregorian calendars, reports, and Rial/Toman switching | `Live` | [Open app](https://hesab.shayanmonavari.ir) |
-| **[Sh.M SiteWatch](https://watch.shayanmonavari.ir)** | Public cloud website monitoring on Cloudflare Workers with a unified Sh.M account | `Live` | [Open app](https://watch.shayanmonavari.ir) · [Repository](https://github.com/Shayanmonavari1388/shm-sitewatch) |
-| **[Sh.M-SubWatch](https://github.com/Shayanmonavari1388/Sh.M-SubWatch)** | Subscription and software-cost manager for Windows, Linux, and the web, with renewal alerts | `v0.1.1` | [Web app](https://subwatch.shayanmonavari.ir) · [Releases](https://github.com/Shayanmonavari1388/Sh.M-SubWatch/releases) |
-| **[Sh.M Control](https://github.com/Shayanmonavari1388/Sh.M-control)** | Windows system, gaming, and network utility | `v1.1.0` | [Releases](https://github.com/Shayanmonavari1388/Sh.M-control/releases/latest) |
-| **[Sh.M Lock](https://myket.ir/app/com.shm.lock)** | Android app lock and privacy protection with PIN, biometrics, and a fake calculator | `v1.0.1` | [Myket](https://myket.ir/app/com.shm.lock) |
-| **[NetSpeedo](https://myket.ir/app/com.shm.netspeedo)** | Android internet speed test and network tools, built with Kotlin | `v1.1.0` | [Myket](https://myket.ir/app/com.shm.netspeedo) |
-| **[Sh.M Device Monitor](https://myket.ir/app/com.shm.devicemonitor)** | Android hardware and network monitoring for CPU, RAM, battery, and storage | `v1.0` | [Myket](https://myket.ir/app/com.shm.devicemonitor) |
-| **[WordPress on Railway](https://github.com/Shayanmonavari1388/wordpress_railway-)** | Ready-to-deploy WordPress on Railway with MySQL and persistent storage | `WP 7.2.0 / PHP 8.4` | [Deploy guide](https://github.com/Shayanmonavari1388/wordpress_railway-#readme) |
-
-<table>
-<tr>
-<td align="center" width="33%">
-<a href="https://hesab.shayanmonavari.ir"><img src="https://shm-sitepulse-api.shayanmonavary1404.workers.dev/assets/accounting-icon.webp" alt="Sh.M Daily Accounting icon" width="120"></a><br>
-<strong>Sh.M Daily Accounting</strong><br>
-Daily income and expense accounting with Jalali/Gregorian calendars, reports, and Rial/Toman switching.<br>
-<a href="https://hesab.shayanmonavari.ir">Demo</a>
-</td>
-<td align="center" width="33%">
-<a href="https://watch.shayanmonavari.ir"><img src="https://watch.shayanmonavari.ir/assets/icon.webp" alt="Sh.M SiteWatch icon" width="120"></a><br>
-<strong>Sh.M SiteWatch</strong><br>
-Public cloud website monitoring on Cloudflare Workers with a unified Sh.M account.<br>
-<a href="https://watch.shayanmonavari.ir">Demo</a> · <a href="https://github.com/Shayanmonavari1388/shm-sitewatch">Repository</a>
-</td>
-<td align="center" width="33%">
-<a href="https://subwatch.shayanmonavari.ir"><img src="https://subwatch.shayanmonavari.ir/assets/icon.webp" alt="Sh.M-SubWatch icon" width="120"></a><br>
-<strong>Sh.M-SubWatch</strong><br>
-Subscription and software-cost manager for Windows, Linux, and the web, with renewal alerts.<br>
-<a href="https://subwatch.shayanmonavari.ir">Demo</a> · <a href="https://github.com/Shayanmonavari1388/Sh.M-SubWatch/releases">Download</a>
-</td>
-</tr>
-<tr>
-<td align="center" width="33%">
-<a href="https://github.com/Shayanmonavari1388/Sh.M-control/releases/latest"><img src="https://raw.githubusercontent.com/Shayanmonavari1388/Sh.M-control/main/resources/icons/app_icon_256.png" alt="Sh.M Control icon" width="120"></a><br>
-<strong>Sh.M Control</strong><br>
-Windows system, gaming, and network utility.<br>
-<a href="https://github.com/Shayanmonavari1388/Sh.M-control/releases/latest">Download</a> · <a href="https://github.com/Shayanmonavari1388/Sh.M-control">Repository</a>
-</td>
-<td align="center" width="33%">
-<a href="https://myket.ir/app/com.shm.lock"><img src="https://portfolio.shayanmonavari.ir/shm-lock-icon.jpg" alt="Sh.M Lock icon" width="120"></a><br>
-<strong>Sh.M Lock</strong><br>
-Android app lock and privacy protection with PIN, biometrics, and a fake calculator.<br>
-<a href="https://myket.ir/app/com.shm.lock">Myket</a>
-</td>
-<td align="center" width="33%">
-<a href="https://myket.ir/app/com.shm.netspeedo"><img src="https://portfolio.shayanmonavari.ir/netspeedo-icon.jpg" alt="NetSpeedo icon" width="120"></a><br>
-<strong>NetSpeedo</strong><br>
-Android internet speed test and network tools, built with Kotlin.<br>
-<a href="https://myket.ir/app/com.shm.netspeedo">Myket</a>
-</td>
-</tr>
-<tr>
-<td align="center" width="33%">
-<a href="https://myket.ir/app/com.shm.devicemonitor"><img src="https://portfolio.shayanmonavari.ir/device-monitor-icon.png" alt="Sh.M Device Monitor icon" width="120"></a><br>
-<strong>Sh.M Device Monitor</strong><br>
-Android hardware and network monitoring for CPU, RAM, battery, and storage.<br>
-<a href="https://myket.ir/app/com.shm.devicemonitor">Myket</a>
-</td>
-</tr>
-</table>
-
-## Tech stack
-
-| Area | Tools |
-| --- | --- |
-| **Languages** | Python · JavaScript/TypeScript · PHP · Kotlin (Android) |
-| **Desktop** | PySide6 · SQLite · PyInstaller · Inno Setup |
-| **Web** | HTML/CSS/JavaScript · WordPress · Cloudflare Pages/Workers · Docker |
-| **Focus** | Networking · DNS/TLS diagnostics · website SEO and monitoring · applied security · Persian/English interfaces |
-
+- **[Sh.M Daily Accounting](https://hesab.shayanmonavari.ir)** — daily income/expense accounting, Jalali/Gregorian, Rial/Toman.
+- **[Sh.M SiteWatch](https://watch.shayanmonavari.ir)** — public cloud website monitoring ([repository](https://github.com/Shayanmonavari1388/shm-sitewatch)).
+- **[Sh.M-SubWatch](https://github.com/Shayanmonavari1388/Sh.M-SubWatch)** — subscription manager for Windows, Linux, and [web](https://subwatch.shayanmonavari.ir), with renewal alerts.
+- **[Sh.M Control](https://github.com/Shayanmonavari1388/Sh.M-control)** — Windows system, gaming, and network utility.
+- **Android (Kotlin):** [Sh.M Lock](https://myket.ir/app/com.shm.lock) · [NetSpeedo](https://myket.ir/app/com.shm.netspeedo) · [Sh.M Device Monitor](https://myket.ir/app/com.shm.devicemonitor) on Myket.
+- **[WordPress on Railway](https://github.com/Shayanmonavari1388/wordpress_railway-)** — ready-to-deploy WordPress template.
 
 ## Architecture, testing, and security
 
-| Product | Architecture |
-| --- | --- |
-| **Sh.M SitePulse** | Zero-dependency Python CLI (standard library only) with modular checks, SQLite history, a self-contained RTL dashboard, Telegram/email alerts, and a Cloudflare Worker check API |
-| **Sh.M Network & IT Suite** | Modular PySide6 desktop workstation; tools live in `modules/` and `plugins/`, data stays in local SQLite |
-| **Sh.M LiveDub** | Chrome extension, Android app, and a local Node.js runtime; API keys stay on the user's device, with no project server and no telemetry |
-| **Sh.M SiteWatch** | Cloudflare Worker + D1 + Cron, with accounts provided by the unified Sh.M Portal through a service binding |
-| **Sh.M-SubWatch** | Python desktop app with local SQLite, a single-file web version, and a cloud version on Cloudflare Workers + D1 with the unified Sh.M account |
-| **Sh.M Daily Accounting** | Live web app with password login, Jalali/Gregorian calendars, reports, and XLSX/CSV/JSON export |
-
-**Testing evidence:** SitePulse ships with 76 unit tests; LiveDub documents 229 unit and structural tests in its test report; SubWatch ships with 10 unit tests; SiteWatch ships with Node test files for URL validation, Sh.M auth and per-user isolation, alerts/public status, and Telegram. Public repositories run CI on GitHub Actions — see each repository's Actions tab.
-
-**Security practices:** public-URL checks in SitePulse and SiteWatch block private, localhost, link-local, and metadata addresses (SSRF protection, including redirect targets in SiteWatch); cloud products isolate every user's data by account; tokens and passwords are read from environment variables or Cloudflare secrets, never committed to source or printed in output; desktop data stays in local SQLite.
-
-**Real usage, stated honestly:** SiteWatch, SubWatch, and Daily Accounting are live public web apps anyone can register for and use. No user-count claims are made here.
+Python/JavaScript/TypeScript/PHP/Kotlin; PySide6 desktop apps with local SQLite; Cloudflare Workers + D1 + Cron for cloud products with a unified Sh.M account. SitePulse ships 76 unit tests, LiveDub documents 229 tests, SubWatch ships 10 tests, and public repositories run CI on GitHub Actions. Public-URL checks block private/localhost/metadata addresses (SSRF protection), cloud data is isolated per account, and secrets are never committed to source.
 
 ## Sh.M Roadmap
 
-- **Now:** strengthen the three main products — SitePulse, Network & IT Suite, and LiveDub — with better documentation, real screenshots, and complete download/install/run guides.
-- **2027:** stabilize the current products and grow real users; fix what real users report and keep quality ahead of new features.
-- **2028:** build sustainable revenue, dependable support, and the Sh.M brand around products people use daily.
-- **2029:** grow Sh.M into a small team and a real business built on independent software products, in Persian and English.
-
-## Sh.M
-
-**Sh.M** is the parent brand behind these products. SitePulse, Network & IT Suite, LiveDub, Daily Accounting, SiteWatch, SubWatch, Control, Lock, NetSpeedo, and Device Monitor are developed under one name, with a shared focus on practical tools, simple installation, complete documentation, and bilingual Persian/English interfaces.
+- **2027:** stabilize the current products and grow real users.
+- **2028:** sustainable revenue, dependable support, and the Sh.M brand.
+- **2029:** a small team and a real business built on independent software products.
 
 ---
 
@@ -178,147 +63,35 @@ Android hardware and network monitoring for CPU, RAM, battery, and storage.<br>
 
 ## درباره من
 
-زیر برند **Sh.M** نرم‌افزار کاربردی می‌سازم: نصب ساده، مستندات کامل و رابط دوزبانه فارسی راست‌به‌چپ و انگلیسی. سایت محصولات: [shm.shayanmonavari.ir](https://shm.shayanmonavari.ir/).
+زیر برند **Sh.M** محصولات نرم‌افزاری کاربردی می‌سازم؛ با تمرکز بر سادگی، کارکرد مطمئن، مستندات روشن و پشتیبانی دوزبانه فارسی و انگلیسی.
 
-| | |
-| --- | --- |
-| **تمرکز فعلی** | پایش سلامت و سئوی سایت · ابزارهای شبکه و فناوری اطلاعات · نرم‌افزار دسکتاپ دوزبانه |
-| **وب‌سایت** | [shayanmonavari.ir](https://shayanmonavari.ir) |
-| **Sh.M** | [shm.shayanmonavari.ir](https://shm.shayanmonavari.ir/) |
-| **نقش‌ها** | توسعه‌دهنده · سازنده‌ی محصول · بنیان‌گذار محصولات Sh.M |
+[وب‌سایت شخصی](https://shayanmonavari.ir) · [سایت محصولات](https://shm.shayanmonavari.ir/) · [گیت‌هاب](https://github.com/Shayanmonavari1388)
 
 ## محصولات اصلی
 
-سایتتان را پایش کنید، ابزار شبکه‌تان را اجرا کنید و ویدیو را زنده دوبله کنید — سه محصولی که همین امروز می‌توانید دانلود یا باز کنید.
-
-| پروژه | کاربرد | نسخه | لینک |
-| --- | --- | :---: | --- |
-| **[Sh.M SitePulse](https://github.com/Shayanmonavari1388/shm-sitepulse)** | مانیتورینگ سلامت، SSL، هدرهای امنیتی و سئوی سایت با هشدار و گزارش روزانه | `v0.5.0` | [سایت زنده](https://shayanmonavari1388.github.io/shm-sitepulse/) · [نسخه‌ها](https://github.com/Shayanmonavari1388/shm-sitepulse/releases) |
-| **[Sh.M Network & IT Suite](https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite)** | ایستگاه کاری دسکتاپ ماژولار برای عیب‌یابی شبکه، DNS و TLS | `v3.3.1` | [نسخه‌ها](https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite/releases/latest) |
-| **[Sh.M LiveDub](https://github.com/Shayanmonavari1388/shm-livdub)** | دوبله زنده برای تب‌های کروم، فایل‌های ویدیویی و اندروید | `v1.1.6` | [سایت زنده](https://shayanmonavari1388.github.io/shm-livdub/) · [اسکرین‌شات‌ها](https://github.com/Shayanmonavari1388/shm-livdub#screenshots) |
-
-<table>
-<tr>
-<td align="center" width="33%">
-<a href="https://shayanmonavari1388.github.io/shm-sitepulse/"><img src="https://shm-sitepulse-api.shayanmonavary1404.workers.dev/assets/icon.webp" alt="Sh.M SitePulse icon" width="120"></a><br>
-<strong>Sh.M SitePulse</strong><br>
-مانیتورینگ سلامت، SSL، هدرهای امنیتی و سئوی سایت با هشدار و گزارش روزانه.<br>
-<a href="https://shayanmonavari1388.github.io/shm-sitepulse/">دمو</a> · <a href="https://github.com/Shayanmonavari1388/shm-sitepulse/releases">دانلود</a> · <a href="https://github.com/Shayanmonavari1388/shm-sitepulse">مخزن</a>
-</td>
-<td align="center" width="33%">
-<a href="https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite/releases/latest"><img src="https://raw.githubusercontent.com/Shayanmonavari1388/ShM-Network-IT-Suite/main/resources/icons/app.png" alt="Sh.M Network and IT Suite icon" width="120"></a><br>
-<strong>Sh.M Network &amp; IT Suite</strong><br>
-ایستگاه کاری دسکتاپ ماژولار برای عیب‌یابی شبکه، DNS و TLS.<br>
-<a href="https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite/releases/latest">دانلود</a> · <a href="https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite">مخزن</a>
-</td>
-<td align="center" width="33%">
-<a href="https://shayanmonavari1388.github.io/shm-livdub/"><img src="https://raw.githubusercontent.com/Shayanmonavari1388/shm-livdub/main/docs/assets/icon.png" alt="Sh.M LiveDub icon" width="120"></a><br>
-<strong>Sh.M LiveDub</strong><br>
-دوبله زنده برای تب‌های کروم، فایل‌های ویدیویی و اندروید.<br>
-<a href="https://shayanmonavari1388.github.io/shm-livdub/">دمو</a> · <a href="https://github.com/Shayanmonavari1388/shm-livdub">مخزن</a> · <a href="https://github.com/Shayanmonavari1388/shm-livdub#screenshots">اسکرین‌شات‌ها</a>
-</td>
-</tr>
-</table>
+| پروژه | کاربرد | لینک |
+| --- | --- | --- |
+| **[Sh.M SitePulse](https://github.com/Shayanmonavari1388/shm-sitepulse)** `v0.5.0` | مانیتورینگ سلامت، SSL، هدرهای امنیتی و سئوی سایت با هشدار و گزارش روزانه | [سایت زنده](https://shayanmonavari1388.github.io/shm-sitepulse/) · [نسخه‌ها](https://github.com/Shayanmonavari1388/shm-sitepulse/releases) |
+| **[Sh.M Network & IT Suite](https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite)** `v3.3.1` | ایستگاه کاری دسکتاپ ماژولار برای عیب‌یابی شبکه، DNS و TLS | [نسخه‌ها](https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite/releases/latest) |
+| **[Sh.M LiveDub](https://github.com/Shayanmonavari1388/shm-livdub)** `v1.1.6` | دوبله زنده برای تب‌های کروم، فایل‌های ویدیویی و اندروید | [سایت زنده](https://shayanmonavari1388.github.io/shm-livdub/) · [اسکرین‌شات‌ها](https://github.com/Shayanmonavari1388/shm-livdub#screenshots) |
 
 ## محصولات فرعی
 
-| پروژه | کاربرد | نسخه | لینک |
-| --- | --- | :---: | --- |
-| **[حساب‌وکتاب روزانه](https://hesab.shayanmonavari.ir)** | حسابداری روزانه درآمد و هزینه با تقویم جلالی/میلادی، گزارش و جابه‌جایی ریال/تومان | `زنده` | [باز کردن برنامه](https://hesab.shayanmonavari.ir) |
-| **[Sh.M SiteWatch](https://watch.shayanmonavari.ir)** | پایش عمومی سایت روی Cloudflare Workers با حساب یکپارچه Sh.M | `زنده` | [باز کردن برنامه](https://watch.shayanmonavari.ir) · [مخزن](https://github.com/Shayanmonavari1388/shm-sitewatch) |
-| **[Sh.M-SubWatch](https://github.com/Shayanmonavari1388/Sh.M-SubWatch)** | مدیریت اشتراک‌ها و هزینه‌های نرم‌افزاری با هشدار تمدید | `v0.1.1` | [نسخه وب](https://subwatch.shayanmonavari.ir) · [نسخه‌ها](https://github.com/Shayanmonavari1388/Sh.M-SubWatch/releases) |
-| **[Sh.M Control](https://github.com/Shayanmonavari1388/Sh.M-control)** | ابزار ویندوزی مدیریت سیستم، بازی و شبکه | `v1.1.0` | [نسخه‌ها](https://github.com/Shayanmonavari1388/Sh.M-control/releases/latest) |
-| **[Sh.M Lock](https://myket.ir/app/com.shm.lock)** | قفل برنامه و حریم خصوصی اندروید با PIN، بیومتریک و ماشین‌حساب مخفی | `v1.0.1` | [مایکت](https://myket.ir/app/com.shm.lock) |
-| **[NetSpeedo](https://myket.ir/app/com.shm.netspeedo)** | تست سرعت اینترنت و ابزار شبکه اندروید با Kotlin | `v1.1.0` | [مایکت](https://myket.ir/app/com.shm.netspeedo) |
-| **[Sh.M Device Monitor](https://myket.ir/app/com.shm.devicemonitor)** | پایش سخت‌افزار و شبکه اندروید؛ پردازنده، رم، باتری و حافظه | `v1.0` | [مایکت](https://myket.ir/app/com.shm.devicemonitor) |
-| **[WordPress on Railway](https://github.com/Shayanmonavari1388/wordpress_railway-)** | اجرای آماده وردپرس روی Railway با MySQL و فضای ماندگار | `WP 7.2.0 / PHP 8.4` | [راهنمای استقرار](https://github.com/Shayanmonavari1388/wordpress_railway-#readme) |
-
-<table>
-<tr>
-<td align="center" width="33%">
-<a href="https://hesab.shayanmonavari.ir"><img src="https://shm-sitepulse-api.shayanmonavary1404.workers.dev/assets/accounting-icon.webp" alt="حساب‌وکتاب روزانه icon" width="120"></a><br>
-<strong>حساب‌وکتاب روزانه</strong><br>
-حسابداری روزانه درآمد و هزینه با تقویم جلالی/میلادی، گزارش و جابه‌جایی ریال/تومان.<br>
-<a href="https://hesab.shayanmonavari.ir">دمو</a>
-</td>
-<td align="center" width="33%">
-<a href="https://watch.shayanmonavari.ir"><img src="https://watch.shayanmonavari.ir/assets/icon.webp" alt="Sh.M SiteWatch icon" width="120"></a><br>
-<strong>Sh.M SiteWatch</strong><br>
-پایش عمومی سایت روی Cloudflare Workers با حساب یکپارچه Sh.M.<br>
-<a href="https://watch.shayanmonavari.ir">دمو</a> · <a href="https://github.com/Shayanmonavari1388/shm-sitewatch">مخزن</a>
-</td>
-<td align="center" width="33%">
-<a href="https://subwatch.shayanmonavari.ir"><img src="https://subwatch.shayanmonavari.ir/assets/icon.webp" alt="Sh.M-SubWatch icon" width="120"></a><br>
-<strong>Sh.M-SubWatch</strong><br>
-مدیریت اشتراک‌ها و هزینه‌های نرم‌افزاری با هشدار تمدید.<br>
-<a href="https://subwatch.shayanmonavari.ir">دمو</a> · <a href="https://github.com/Shayanmonavari1388/Sh.M-SubWatch/releases">دانلود</a>
-</td>
-</tr>
-<tr>
-<td align="center" width="33%">
-<a href="https://github.com/Shayanmonavari1388/Sh.M-control/releases/latest"><img src="https://raw.githubusercontent.com/Shayanmonavari1388/Sh.M-control/main/resources/icons/app_icon_256.png" alt="Sh.M Control icon" width="120"></a><br>
-<strong>Sh.M Control</strong><br>
-ابزار ویندوزی مدیریت سیستم، بازی و شبکه.<br>
-<a href="https://github.com/Shayanmonavari1388/Sh.M-control/releases/latest">دانلود</a> · <a href="https://github.com/Shayanmonavari1388/Sh.M-control">مخزن</a>
-</td>
-<td align="center" width="33%">
-<a href="https://myket.ir/app/com.shm.lock"><img src="https://portfolio.shayanmonavari.ir/shm-lock-icon.jpg" alt="Sh.M Lock icon" width="120"></a><br>
-<strong>Sh.M Lock</strong><br>
-قفل برنامه و حریم خصوصی اندروید با PIN، بیومتریک و ماشین‌حساب مخفی.<br>
-<a href="https://myket.ir/app/com.shm.lock">مایکت</a>
-</td>
-<td align="center" width="33%">
-<a href="https://myket.ir/app/com.shm.netspeedo"><img src="https://portfolio.shayanmonavari.ir/netspeedo-icon.jpg" alt="NetSpeedo icon" width="120"></a><br>
-<strong>NetSpeedo</strong><br>
-تست سرعت اینترنت و ابزار شبکه اندروید با Kotlin.<br>
-<a href="https://myket.ir/app/com.shm.netspeedo">مایکت</a>
-</td>
-</tr>
-<tr>
-<td align="center" width="33%">
-<a href="https://myket.ir/app/com.shm.devicemonitor"><img src="https://portfolio.shayanmonavari.ir/device-monitor-icon.png" alt="Sh.M Device Monitor icon" width="120"></a><br>
-<strong>Sh.M Device Monitor</strong><br>
-پایش سخت‌افزار و شبکه اندروید؛ پردازنده، رم، باتری و حافظه.<br>
-<a href="https://myket.ir/app/com.shm.devicemonitor">مایکت</a>
-</td>
-</tr>
-</table>
-
+- **[حساب‌وکتاب روزانه](https://hesab.shayanmonavari.ir)** — حسابداری درآمد و هزینه با تقویم جلالی/میلادی و ریال/تومان.
+- **[Sh.M SiteWatch](https://watch.shayanmonavari.ir)** — پایش عمومی سایت روی کلودفلر ([مخزن](https://github.com/Shayanmonavari1388/shm-sitewatch)).
+- **[Sh.M-SubWatch](https://github.com/Shayanmonavari1388/Sh.M-SubWatch)** — مدیریت اشتراک برای ویندوز، لینوکس و [وب](https://subwatch.shayanmonavari.ir) با هشدار تمدید.
+- **[Sh.M Control](https://github.com/Shayanmonavari1388/Sh.M-control)** — ابزار سیستم، بازی و شبکه ویندوز.
+- **اندروید (کاتلین):** [Sh.M Lock](https://myket.ir/app/com.shm.lock) · [NetSpeedo](https://myket.ir/app/com.shm.netspeedo) · [Sh.M Device Monitor](https://myket.ir/app/com.shm.devicemonitor) در مایکت.
+- **[WordPress on Railway](https://github.com/Shayanmonavari1388/wordpress_railway-)** — قالب آماده استقرار وردپرس.
 
 ## معماری، تست و امنیت
 
-| محصول | معماری |
-| --- | --- |
-| **Sh.M SitePulse** | ابزار خط فرمان پایتون بدون وابستگی خارجی (فقط کتابخانه‌ی استاندارد) با چک‌های ماژولار، تاریخچه‌ی SQLite، داشبورد راست‌به‌چپ مستقل، هشدار تلگرام/ایمیل و API چک روی Cloudflare Worker |
-| **Sh.M Network & IT Suite** | ایستگاه کاری دسکتاپ ماژولار با PySide6؛ ابزارها در `modules/` و `plugins/` هستند و داده در SQLite محلی می‌ماند |
-| **Sh.M LiveDub** | افزونه‌ی Chrome، برنامه‌ی اندروید و موتور محلی Node.js؛ کلیدهای API روی دستگاه کاربر می‌مانند، بدون سرور پروژه و بدون تلمتری |
-| **Sh.M SiteWatch** | Cloudflare Worker + D1 + Cron، با حساب کاربری سیستم یکپارچه‌ی Sh.M Portal از طریق Service Binding |
-| **Sh.M-SubWatch** | برنامه‌ی دسکتاپ پایتون با SQLite محلی، نسخه‌ی وب تک‌فایل و نسخه‌ی ابری روی Cloudflare Workers + D1 با حساب یکپارچه‌ی Sh.M |
-| **حساب‌وکتاب روزانه** | برنامه‌ی وب زنده با ورود رمزدار، تقویم جلالی/میلادی، گزارش و خروجی XLSX/CSV/JSON |
-
-**شواهد تست:** SitePulse تعداد ۷۶ تست واحد دارد؛ LiveDub در گزارش تستش ۲۲۹ تست واحد و ساختاری را مستند کرده است؛ SubWatch تعداد ۱۰ تست واحد دارد؛ SiteWatch فایل‌های تست Node برای اعتبارسنجی نشانی، ورود Sh.M و جداسازی هر کاربر، هشدار/صفحه‌ی وضعیت عمومی و تلگرام دارد. مخزن‌های عمومی CI روی GitHub Actions دارند — تب Actions هر مخزن را ببینید.
-
-**رویه‌های امنیتی:** چک‌های نشانی عمومی در SitePulse و SiteWatch آدرس‌های خصوصی، localhost، link-local و metadata را مسدود می‌کنند (محافظت SSRF، در SiteWatch شامل مقصد redirectها)؛ محصولات ابری داده‌ی هر کاربر را بر اساس حساب جدا می‌کنند؛ توکن و رمز فقط از متغیر محیطی یا secret کلودفلر خوانده می‌شود و هرگز در سورس یا خروجی نمی‌آید؛ داده‌ی دسکتاپ در SQLite محلی می‌ماند.
-
-**استفاده‌ی واقعی، صادقانه:** SiteWatch و SubWatch و حساب‌وکتاب روزانه برنامه‌های وب عمومی و زنده‌اند که هر کسی می‌تواند در آن‌ها ثبت‌نام کند و استفاده کند. اینجا هیچ ادعایی درباره‌ی تعداد کاربر نمی‌شود.
+پایتون، جاوااسکریپت، تایپ‌اسکریپت، PHP و کاتلین؛ برنامه‌های دسکتاپ PySide6 با SQLite محلی؛ محصولات ابری روی Cloudflare Workers و D1 و Cron با حساب یکپارچه Sh.M. ‏SitePulse تعداد ۷۶ تست، LiveDub تعداد ۲۲۹ تست مستند و SubWatch تعداد ۱۰ تست دارد و مخزن‌های عمومی CI دارند. چک‌های نشانی عمومی آدرس‌های خصوصی و localhost را مسدود می‌کنند، داده ابری هر کاربر جداست و هیچ رمزی در سورس نمی‌آید.
 
 ## نقشه راه Sh.M
 
-- **الان:** تقویت سه محصول اصلی — SitePulse، Network & IT Suite و LiveDub — با مستندات بهتر، اسکرین‌شات واقعی و راهنمای کامل دانلود/نصب/اجرا.
-- **۲۰۲۷:** پایدار کردن محصولات فعلی و رشد کاربران واقعی؛ رفع آنچه کاربران واقعی گزارش می‌کنند و جلوتر نگه‌داشتن کیفیت از قابلیت تازه.
-- **۲۰۲۸:** ساختن درآمد پایدار، پشتیبانی قابل اتکا و برند Sh.M حول محصولاتی که مردم روزانه به کار می‌برند.
-- **۲۰۲۹:** رشد Sh.M به یک تیم کوچک و کسب‌وکاری واقعی بر پایه‌ی محصولات نرم‌افزاری مستقل، به فارسی و انگلیسی.
-
-## Sh.M
-
-**Sh.M** برند مادر این محصولات است. SitePulse، Network & IT Suite، LiveDub، حساب‌وکتاب روزانه، SiteWatch، SubWatch، Control، Lock، NetSpeedo و Device Monitor زیر یک نام توسعه داده می‌شوند؛ با تمرکز مشترک روی ابزار کاربردی، نصب ساده، مستندات کامل و رابط دوزبانه فارسی/انگلیسی.
-
-</div>
-
----
-
-<div align="center">
-
-**Shayan Monavari — Sh.M** · [shayanmonavari.ir](https://shayanmonavari.ir) · [shm.shayanmonavari.ir](https://shm.shayanmonavari.ir/)
+- **۲۰۲۷:** پایدار کردن محصولات فعلی و رشد کاربران واقعی.
+- **۲۰۲۸:** درآمد پایدار، پشتیبانی قابل اتکا و برند Sh.M.
+- **۲۰۲۹:** تیم کوچک و کسب‌وکاری واقعی بر پایه محصولات نرم‌افزاری مستقل.
 
 </div>
