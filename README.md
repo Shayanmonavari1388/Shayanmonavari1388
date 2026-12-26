@@ -34,18 +34,20 @@ I build practical software products under Sh.M, focused on simplicity, reliable 
 
 | Project | What it does | Try it |
 | --- | --- | --- |
-| **[Sh.M SitePulse](https://github.com/Shayanmonavari1388/shm-sitepulse)** `v0.5.0` | Website health, SSL, security-header, and SEO monitoring with alerts and daily reports | [Live site](https://shayanmonavari1388.github.io/shm-sitepulse/) · [Releases](https://github.com/Shayanmonavari1388/shm-sitepulse/releases) |
-| **[Sh.M Network & IT Suite](https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite)** `v3.3.1` | Modular desktop workstation for network diagnostics, DNS, TLS, and IT administration | [Releases](https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite/releases/latest) |
-| **[Sh.M LiveDub](https://github.com/Shayanmonavari1388/shm-livdub)** `v1.1.6` | Live dubbing for Chrome tabs, video files, and Android | [Live site](https://shayanmonavari1388.github.io/shm-livdub/) · [Screenshots](https://github.com/Shayanmonavari1388/shm-livdub#screenshots) |
+| **[Sh.M SitePulse](https://github.com/Shayanmonavari1388/shm-sitepulse)** `v0.5.0` | Website health, SSL, security-header, and SEO monitoring with alerts and daily reports | [Live site](https://shayanmonavari1388.github.io/shm-sitepulse/) · [Releases](https://github.com/Shayanmonavari1388/shm-sitepulse/releases) · [Docs](https://github.com/Shayanmonavari1388/shm-sitepulse#readme) · [Tests/CI](https://github.com/Shayanmonavari1388/shm-sitepulse/actions) |
+| **[Sh.M Network & IT Suite](https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite)** `v3.3.1` | Modular desktop workstation for network diagnostics, DNS, TLS, and IT administration | [Releases](https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite/releases/latest) · [Docs](https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite#readme) · [Tests/CI](https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite/actions) |
+| **[Sh.M LiveDub](https://github.com/Shayanmonavari1388/shm-livdub)** `v1.1.6` (release tag `V1`) | Live dubbing for Chrome tabs, video files, and Android | [Live site](https://shayanmonavari1388.github.io/shm-livdub/) · [Docs](https://github.com/Shayanmonavari1388/shm-livdub#readme) · [Screenshots](https://github.com/Shayanmonavari1388/shm-livdub#screenshots) · [Tests/CI](https://github.com/Shayanmonavari1388/shm-livdub/actions) |
 
 ## Secondary products
 
 - **[Sh.M Daily Accounting](https://hesab.shayanmonavari.ir)** — daily income/expense accounting, Jalali/Gregorian, Rial/Toman.
 - **[Sh.M SiteWatch](https://watch.shayanmonavari.ir)** — public cloud website monitoring ([repository](https://github.com/Shayanmonavari1388/shm-sitewatch)).
-- **[Sh.M-SubWatch](https://github.com/Shayanmonavari1388/Sh.M-SubWatch)** — subscription manager for Windows, Linux, and [web](https://subwatch.shayanmonavari.ir), with renewal alerts.
+- **[Sh.M-SubWatch](https://github.com/Shayanmonavari1388/Sh.M-SubWatch)** `v0.2.0` — subscription manager for Windows, Linux, and [web](https://subwatch.shayanmonavari.ir), with renewal alerts.
 - **[Sh.M Control](https://github.com/Shayanmonavari1388/Sh.M-control)** — Windows system, gaming, and network utility.
 - **Android (Kotlin):** [Sh.M Lock](https://myket.ir/app/com.shm.lock) · [NetSpeedo](https://myket.ir/app/com.shm.netspeedo) · [Sh.M Device Monitor](https://myket.ir/app/com.shm.devicemonitor) on Myket.
 - **[WordPress on Railway](https://github.com/Shayanmonavari1388/wordpress_railway-)** — ready-to-deploy WordPress template.
+
+**Release signal (checked 26 December 2026):** 12 GitHub releases · 16 release-asset downloads in total (SitePulse 1 · Network & IT Suite 5 · LiveDub 2 · SubWatch 6 · Control 2). Source ZIP downloads are not counted; this is not a user count.
 
 ## Architecture, testing, and security
 
@@ -71,18 +73,20 @@ Python/JavaScript/TypeScript/PHP/Kotlin; PySide6 desktop apps with local SQLite;
 
 | پروژه | کاربرد | لینک |
 | --- | --- | --- |
-| **[Sh.M SitePulse](https://github.com/Shayanmonavari1388/shm-sitepulse)** `v0.5.0` | مانیتورینگ سلامت، SSL، هدرهای امنیتی و سئوی سایت با هشدار و گزارش روزانه | [سایت زنده](https://shayanmonavari1388.github.io/shm-sitepulse/) · [نسخه‌ها](https://github.com/Shayanmonavari1388/shm-sitepulse/releases) |
-| **[Sh.M Network & IT Suite](https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite)** `v3.3.1` | ایستگاه کاری دسکتاپ ماژولار برای عیب‌یابی شبکه، DNS و TLS | [نسخه‌ها](https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite/releases/latest) |
-| **[Sh.M LiveDub](https://github.com/Shayanmonavari1388/shm-livdub)** `v1.1.6` | دوبله زنده برای تب‌های کروم، فایل‌های ویدیویی و اندروید | [سایت زنده](https://shayanmonavari1388.github.io/shm-livdub/) · [اسکرین‌شات‌ها](https://github.com/Shayanmonavari1388/shm-livdub#screenshots) |
+| **[Sh.M SitePulse](https://github.com/Shayanmonavari1388/shm-sitepulse)** `v0.5.0` | مانیتورینگ سلامت، SSL، هدرهای امنیتی و سئوی سایت با هشدار و گزارش روزانه | [سایت زنده](https://shayanmonavari1388.github.io/shm-sitepulse/) · [نسخه‌ها](https://github.com/Shayanmonavari1388/shm-sitepulse/releases) · [مستندات](https://github.com/Shayanmonavari1388/shm-sitepulse#readme) · [تست/CI](https://github.com/Shayanmonavari1388/shm-sitepulse/actions) |
+| **[Sh.M Network & IT Suite](https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite)** `v3.3.1` | ایستگاه کاری دسکتاپ ماژولار برای عیب‌یابی شبکه، DNS و TLS | [نسخه‌ها](https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite/releases/latest) · [مستندات](https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite#readme) · [تست/CI](https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite/actions) |
+| **[Sh.M LiveDub](https://github.com/Shayanmonavari1388/shm-livdub)** `v1.1.6` (برچسب انتشار `V1`) | دوبله زنده برای تب‌های کروم، فایل‌های ویدیویی و اندروید | [سایت زنده](https://shayanmonavari1388.github.io/shm-livdub/) · [مستندات](https://github.com/Shayanmonavari1388/shm-livdub#readme) · [اسکرین‌شات‌ها](https://github.com/Shayanmonavari1388/shm-livdub#screenshots) · [تست/CI](https://github.com/Shayanmonavari1388/shm-livdub/actions) |
 
 ## محصولات فرعی
 
 - **[حساب‌وکتاب روزانه](https://hesab.shayanmonavari.ir)** — حسابداری درآمد و هزینه با تقویم جلالی/میلادی و ریال/تومان.
 - **[Sh.M SiteWatch](https://watch.shayanmonavari.ir)** — پایش عمومی سایت روی کلودفلر ([مخزن](https://github.com/Shayanmonavari1388/shm-sitewatch)).
-- **[Sh.M-SubWatch](https://github.com/Shayanmonavari1388/Sh.M-SubWatch)** — مدیریت اشتراک برای ویندوز، لینوکس و [وب](https://subwatch.shayanmonavari.ir) با هشدار تمدید.
+- **[Sh.M-SubWatch](https://github.com/Shayanmonavari1388/Sh.M-SubWatch)** `v0.2.0` — مدیریت اشتراک برای ویندوز، لینوکس و [وب](https://subwatch.shayanmonavari.ir) با هشدار تمدید.
 - **[Sh.M Control](https://github.com/Shayanmonavari1388/Sh.M-control)** — ابزار سیستم، بازی و شبکه ویندوز.
 - **اندروید (کاتلین):** [Sh.M Lock](https://myket.ir/app/com.shm.lock) · [NetSpeedo](https://myket.ir/app/com.shm.netspeedo) · [Sh.M Device Monitor](https://myket.ir/app/com.shm.devicemonitor) در مایکت.
 - **[WordPress on Railway](https://github.com/Shayanmonavari1388/wordpress_railway-)** — قالب آماده استقرار وردپرس.
+
+**سیگنال انتشار (بررسی‌شده در 26 دسامبر 2026):** 12 نسخه‌ی GitHub · مجموع 16 دانلود فایل Release (SitePulse 1 · Network & IT Suite 5 · LiveDub 2 · SubWatch 6 · Control 2). دانلود ZIP سورس شمرده نمی‌شود؛ این تعداد کاربر نیست.
 
 ## معماری، تست و امنیت
 
