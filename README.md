@@ -63,7 +63,7 @@ Daily income and expense accounting with Jalali/Gregorian calendars, reports, an
 </tr>
 </table>
 
-## Secondary products
+## Products
 
 <table>
 <tr>
@@ -165,7 +165,7 @@ Python/JavaScript/TypeScript/PHP/Kotlin; PySide6 desktop apps with local SQLite;
 </tr>
 </table>
 
-## محصولات فرعی
+## محصولات
 
 <table>
 <tr>
