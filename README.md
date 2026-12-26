@@ -78,13 +78,13 @@ Public cloud website monitoring on Cloudflare Workers with a unified Sh.M accoun
 </tr>
 <tr>
 <td align="center" width="33%">
-<a href="https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite/releases/latest"><img src="https://img.shields.io/badge/Sh.M-Network_%26_IT_Suite-7C3AED?style=for-the-badge" alt="Sh.M Network and IT Suite"></a><br>
+<a href="https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite/releases/latest"><img src="https://raw.githubusercontent.com/Shayanmonavari1388/ShM-Network-IT-Suite/main/resources/icons/app.png" alt="Sh.M Network and IT Suite icon" width="120"></a><br>
 <strong>Sh.M Network &amp; IT Suite</strong><br>
 Modular desktop workstation for network diagnostics, DNS, TLS, and IT administration.<br>
 <a href="https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite/releases/latest">Download</a> · <a href="https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite">Repository</a>
 </td>
 <td align="center" width="33%">
-<a href="https://github.com/Shayanmonavari1388/Sh.M-control/releases/latest"><img src="https://img.shields.io/badge/Sh.M-Control-DB2777?style=for-the-badge" alt="Sh.M Control"></a><br>
+<a href="https://github.com/Shayanmonavari1388/Sh.M-control/releases/latest"><img src="https://raw.githubusercontent.com/Shayanmonavari1388/Sh.M-control/main/resources/icons/app_icon_256.png" alt="Sh.M Control icon" width="120"></a><br>
 <strong>Sh.M Control</strong><br>
 Windows system, gaming, and network utility.<br>
 <a href="https://github.com/Shayanmonavari1388/Sh.M-control/releases/latest">Download</a> · <a href="https://github.com/Shayanmonavari1388/Sh.M-control">Repository</a>
@@ -153,13 +153,13 @@ Subscription and software-cost manager for Windows and Linux, with renewal alert
 </tr>
 <tr>
 <td align="center" width="33%">
-<a href="https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite/releases/latest"><img src="https://img.shields.io/badge/Sh.M-Network_%26_IT_Suite-7C3AED?style=for-the-badge" alt="Sh.M Network and IT Suite"></a><br>
+<a href="https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite/releases/latest"><img src="https://raw.githubusercontent.com/Shayanmonavari1388/ShM-Network-IT-Suite/main/resources/icons/app.png" alt="Sh.M Network and IT Suite icon" width="120"></a><br>
 <strong>Sh.M Network &amp; IT Suite</strong><br>
 ایستگاه کاری دسکتاپ ماژولار برای عیب‌یابی شبکه، DNS و TLS.<br>
 <a href="https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite/releases/latest">دانلود</a> · <a href="https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite">مخزن</a>
 </td>
 <td align="center" width="33%">
-<a href="https://github.com/Shayanmonavari1388/Sh.M-control/releases/latest"><img src="https://img.shields.io/badge/Sh.M-Control-DB2777?style=for-the-badge" alt="Sh.M Control"></a><br>
+<a href="https://github.com/Shayanmonavari1388/Sh.M-control/releases/latest"><img src="https://raw.githubusercontent.com/Shayanmonavari1388/Sh.M-control/main/resources/icons/app_icon_256.png" alt="Sh.M Control icon" width="120"></a><br>
 <strong>Sh.M Control</strong><br>
 ابزار ویندوزی مدیریت سیستم، بازی و شبکه.<br>
 <a href="https://github.com/Shayanmonavari1388/Sh.M-control/releases/latest">دانلود</a> · <a href="https://github.com/Shayanmonavari1388/Sh.M-control">مخزن</a>
