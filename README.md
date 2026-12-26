@@ -53,6 +53,56 @@ I build practical web, network, and desktop software under **Sh.M** — tools th
 | **Web** | HTML/CSS/JavaScript · WordPress · Cloudflare Pages/Workers · Docker |
 | **Focus** | Networking · DNS/TLS diagnostics · website SEO and monitoring · applied security · Persian/English interfaces |
 
+## Featured Products
+
+<table>
+<tr>
+<td align="center" width="33%">
+<a href="https://shayanmonavari1388.github.io/shm-livdub/"><img src="https://raw.githubusercontent.com/Shayanmonavari1388/shm-livdub/main/docs/assets/icon.png" alt="Sh.M LiveDub icon" width="120"></a><br>
+<strong>Sh.M LiveDub</strong><br>
+Live AI dubbing for Chrome tabs, video files, and Android.<br>
+<a href="https://shayanmonavari1388.github.io/shm-livdub/">Demo</a> · <a href="https://github.com/Shayanmonavari1388/shm-livdub">Repository</a>
+</td>
+<td align="center" width="33%">
+<a href="https://shayanmonavari1388.github.io/shm-sitepulse/"><img src="https://img.shields.io/badge/Sh.M-SitePulse-0F766E?style=for-the-badge" alt="Sh.M SitePulse"></a><br>
+<strong>Sh.M SitePulse</strong><br>
+Website health, SSL, security-header, and SEO monitoring with alerts and daily reports.<br>
+<a href="https://shayanmonavari1388.github.io/shm-sitepulse/">Demo</a> · <a href="https://github.com/Shayanmonavari1388/shm-sitepulse/releases">Download</a>
+</td>
+<td align="center" width="33%">
+<a href="https://watch.shayanmonavari.ir"><img src="https://img.shields.io/badge/Sh.M-SiteWatch-2563EB?style=for-the-badge" alt="Sh.M SiteWatch"></a><br>
+<strong>Sh.M SiteWatch</strong><br>
+Public cloud website monitoring on Cloudflare Workers with a unified Sh.M account.<br>
+<a href="https://watch.shayanmonavari.ir">Demo</a>
+</td>
+</tr>
+<tr>
+<td align="center" width="33%">
+<a href="https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite/releases/latest"><img src="https://img.shields.io/badge/Sh.M-Network_%26_IT_Suite-7C3AED?style=for-the-badge" alt="Sh.M Network and IT Suite"></a><br>
+<strong>Sh.M Network &amp; IT Suite</strong><br>
+Modular desktop workstation for network diagnostics, DNS, TLS, and IT administration.<br>
+<a href="https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite/releases/latest">Download</a> · <a href="https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite">Repository</a>
+</td>
+<td align="center" width="33%">
+<a href="https://github.com/Shayanmonavari1388/Sh.M-control/releases/latest"><img src="https://img.shields.io/badge/Sh.M-Control-DB2777?style=for-the-badge" alt="Sh.M Control"></a><br>
+<strong>Sh.M Control</strong><br>
+Windows system, gaming, and network utility.<br>
+<a href="https://github.com/Shayanmonavari1388/Sh.M-control/releases/latest">Download</a> · <a href="https://github.com/Shayanmonavari1388/Sh.M-control">Repository</a>
+</td>
+<td align="center" width="33%">
+<a href="https://shayanmonavari1388.github.io/Sh.M-SubWatch/"><img src="https://img.shields.io/badge/Sh.M-SubWatch-D97706?style=for-the-badge" alt="Sh.M-SubWatch"></a><br>
+<strong>Sh.M-SubWatch</strong><br>
+Subscription and software-cost manager for Windows and Linux, with renewal alerts.<br>
+<a href="https://shayanmonavari1388.github.io/Sh.M-SubWatch/">Demo</a> · <a href="https://github.com/Shayanmonavari1388/Sh.M-SubWatch/releases">Download</a>
+</td>
+</tr>
+</table>
+
+## Sh.M
+
+**Sh.M** is the parent brand behind these products. LiveDub, SitePulse, SiteWatch, Network &amp; IT Suite, Control, and SubWatch are developed under one name, with a shared focus on practical tools, simple installation, complete documentation, and bilingual Persian/English interfaces.
+
+
 ---
 
 <div dir="rtl" lang="fa">
@@ -77,6 +127,56 @@ I build practical web, network, and desktop software under **Sh.M** — tools th
 | **[Sh.M Network & IT Suite](https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite)** | ایستگاه کاری دسکتاپ ماژولار برای عیب‌یابی شبکه، DNS و TLS | `v3.3.1` | [نسخه‌ها](https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite/releases/latest) |
 | **[Sh.M Control](https://github.com/Shayanmonavari1388/Sh.M-control)** | ابزار ویندوزی مدیریت سیستم، بازی و شبکه | `v1.1.0` | [نسخه‌ها](https://github.com/Shayanmonavari1388/Sh.M-control/releases/latest) |
 | **[WordPress on Railway](https://github.com/Shayanmonavari1388/wordpress_railway-)** | اجرای آماده وردپرس روی Railway با MySQL و فضای ماندگار | `WP 7.2.0 / PHP 8.4` | [راهنمای استقرار](https://github.com/Shayanmonavari1388/wordpress_railway-#readme) |
+
+## محصولات شاخص
+
+<table>
+<tr>
+<td align="center" width="33%">
+<a href="https://shayanmonavari1388.github.io/shm-livdub/"><img src="https://raw.githubusercontent.com/Shayanmonavari1388/shm-livdub/main/docs/assets/icon.png" alt="آیکون Sh.M LiveDub" width="120"></a><br>
+<strong>Sh.M LiveDub</strong><br>
+دوبله زنده با هوش مصنوعی برای تب‌های کروم، فایل‌های ویدیویی و اندروید.<br>
+<a href="https://shayanmonavari1388.github.io/shm-livdub/">دمو</a> · <a href="https://github.com/Shayanmonavari1388/shm-livdub">مخزن</a>
+</td>
+<td align="center" width="33%">
+<a href="https://shayanmonavari1388.github.io/shm-sitepulse/"><img src="https://img.shields.io/badge/Sh.M-SitePulse-0F766E?style=for-the-badge" alt="Sh.M SitePulse"></a><br>
+<strong>Sh.M SitePulse</strong><br>
+مانیتورینگ سلامت، SSL، هدرهای امنیتی و سئوی سایت با هشدار و گزارش روزانه.<br>
+<a href="https://shayanmonavari1388.github.io/shm-sitepulse/">دمو</a> · <a href="https://github.com/Shayanmonavari1388/shm-sitepulse/releases">دانلود</a>
+</td>
+<td align="center" width="33%">
+<a href="https://watch.shayanmonavari.ir"><img src="https://img.shields.io/badge/Sh.M-SiteWatch-2563EB?style=for-the-badge" alt="Sh.M SiteWatch"></a><br>
+<strong>Sh.M SiteWatch</strong><br>
+پایش عمومی سایت روی Cloudflare Workers با حساب یکپارچه Sh.M.<br>
+<a href="https://watch.shayanmonavari.ir">دمو</a>
+</td>
+</tr>
+<tr>
+<td align="center" width="33%">
+<a href="https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite/releases/latest"><img src="https://img.shields.io/badge/Sh.M-Network_%26_IT_Suite-7C3AED?style=for-the-badge" alt="Sh.M Network and IT Suite"></a><br>
+<strong>Sh.M Network &amp; IT Suite</strong><br>
+ایستگاه کاری دسکتاپ ماژولار برای عیب‌یابی شبکه، DNS و TLS.<br>
+<a href="https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite/releases/latest">دانلود</a> · <a href="https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite">مخزن</a>
+</td>
+<td align="center" width="33%">
+<a href="https://github.com/Shayanmonavari1388/Sh.M-control/releases/latest"><img src="https://img.shields.io/badge/Sh.M-Control-DB2777?style=for-the-badge" alt="Sh.M Control"></a><br>
+<strong>Sh.M Control</strong><br>
+ابزار ویندوزی مدیریت سیستم، بازی و شبکه.<br>
+<a href="https://github.com/Shayanmonavari1388/Sh.M-control/releases/latest">دانلود</a> · <a href="https://github.com/Shayanmonavari1388/Sh.M-control">مخزن</a>
+</td>
+<td align="center" width="33%">
+<a href="https://shayanmonavari1388.github.io/Sh.M-SubWatch/"><img src="https://img.shields.io/badge/Sh.M-SubWatch-D97706?style=for-the-badge" alt="Sh.M-SubWatch"></a><br>
+<strong>Sh.M-SubWatch</strong><br>
+مدیریت اشتراک‌ها و هزینه‌های نرم‌افزاری با هشدار تمدید.<br>
+<a href="https://shayanmonavari1388.github.io/Sh.M-SubWatch/">دمو</a> · <a href="https://github.com/Shayanmonavari1388/Sh.M-SubWatch/releases">دانلود</a>
+</td>
+</tr>
+</table>
+
+## Sh.M
+
+**Sh.M** برند مادر این محصولات است. LiveDub، SitePulse، SiteWatch، Network &amp; IT Suite، Control و SubWatch زیر یک نام توسعه داده می‌شوند؛ با تمرکز مشترک روی ابزار کاربردی، نصب ساده، مستندات کامل و رابط دوزبانه فارسی/انگلیسی.
+
 
 </div>
 
