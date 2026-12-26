@@ -16,7 +16,6 @@ I build practical web, network, and desktop software under **Sh.M**. I focus on 
 
 - **Current focus:** website health and SEO monitoring, network/IT tooling, bilingual desktop software
 - **Website:** [shayanmonavari.ir](https://shayanmonavari.ir)
-- **How I work:** real, installable software over demos; tests and CI where a project has them; limitations stated honestly
 
 ## Selected projects
 
@@ -39,12 +38,6 @@ I build practical web, network, and desktop software under **Sh.M**. I focus on 
 | Web | HTML/CSS/JavaScript, WordPress, Cloudflare Pages/Workers, Docker |
 | Focus | Networking, DNS/TLS diagnostics, website SEO and monitoring, applied security, Persian/English interfaces |
 
-## Working principles
-
-- **Installable first:** every project README carries download, install, and run steps for the platforms it supports.
-- **Honest status:** versions, test counts, and limitations match the code and releases; nothing is presented as done before it is verified.
-- **Responsible use:** network and security tools are for systems you own or are explicitly authorized to assess.
-- **Bilingual by design:** Persian RTL and English are first-class, not an afterthought.
 
 ---
 
@@ -56,7 +49,6 @@ I build practical web, network, and desktop software under **Sh.M**. I focus on 
 
 - **تمرکز فعلی:** پایش سلامت و سئوی سایت، ابزارهای شبکه و فناوری اطلاعات، نرم‌افزار دسکتاپ دوزبانه
 - **وب‌سایت:** [shayanmonavari.ir](https://shayanmonavari.ir)
-- **روش کار:** نرم‌افزار واقعی و قابل نصب، نه نمونه نمایشی؛ تست و CI هرجا پروژه دارد؛ محدودیت‌ها صادقانه نوشته می‌شوند
 
 ## پروژه‌های منتخب
 
@@ -70,12 +62,6 @@ I build practical web, network, and desktop software under **Sh.M**. I focus on 
 | [Sh.M Control](https://github.com/Shayanmonavari1388/Sh.M-control) | ابزار ویندوزی مدیریت سیستم، بازی و شبکه | v1.1.0 | [نسخه‌ها](https://github.com/Shayanmonavari1388/Sh.M-control/releases/latest) |
 | [WordPress on Railway](https://github.com/Shayanmonavari1388/wordpress_railway-) | اجرای آماده وردپرس روی Railway با MySQL و فضای ماندگار | WordPress 7.2.0 / PHP 8.4 | [راهنمای استقرار](https://github.com/Shayanmonavari1388/wordpress_railway-#readme) |
 
-## اصول کاری
-
-- **نصب‌پذیر از اول:** هر README مراحل دانلود، نصب و اجرا را برای پلتفرم‌های پشتیبانی‌شده دارد.
-- **وضعیت صادقانه:** نسخه، تست و محدودیت‌ها با کد و Release یکی است و چیزی پیش از راستی‌آزمایی تمام‌شده نشان داده نمی‌شود.
-- **استفاده مسئولانه:** ابزارهای شبکه و امنیت فقط برای سامانه‌هایی هستند که مالکشان هستید یا برای آزمونشان اجازه صریح دارید.
-- **دوزبانه از طراحی:** فارسی راست‌به‌چپ و انگلیسی هر دو درجه‌یک‌اند، نه افزوده‌ای بعدی.
 
 </div>
 
