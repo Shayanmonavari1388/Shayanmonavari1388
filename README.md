@@ -70,7 +70,7 @@ Website health, SSL, security-header, and SEO monitoring with alerts and daily r
 <a href="https://shayanmonavari1388.github.io/shm-sitepulse/">Demo</a> · <a href="https://github.com/Shayanmonavari1388/shm-sitepulse/releases">Download</a>
 </td>
 <td align="center" width="33%">
-<a href="https://watch.shayanmonavari.ir"><img src="https://img.shields.io/badge/Sh.M-SiteWatch-2563EB?style=for-the-badge" alt="Sh.M SiteWatch"></a><br>
+<a href="https://watch.shayanmonavari.ir"><img src="https://watch.shayanmonavari.ir/assets/icon.webp" alt="Sh.M SiteWatch icon" width="120"></a><br>
 <strong>Sh.M SiteWatch</strong><br>
 Public cloud website monitoring on Cloudflare Workers with a unified Sh.M account.<br>
 <a href="https://watch.shayanmonavari.ir">Demo</a>
@@ -145,7 +145,7 @@ Subscription and software-cost manager for Windows and Linux, with renewal alert
 <a href="https://shayanmonavari1388.github.io/shm-sitepulse/">دمو</a> · <a href="https://github.com/Shayanmonavari1388/shm-sitepulse/releases">دانلود</a>
 </td>
 <td align="center" width="33%">
-<a href="https://watch.shayanmonavari.ir"><img src="https://img.shields.io/badge/Sh.M-SiteWatch-2563EB?style=for-the-badge" alt="Sh.M SiteWatch"></a><br>
+<a href="https://watch.shayanmonavari.ir"><img src="https://watch.shayanmonavari.ir/assets/icon.webp" alt="Sh.M SiteWatch icon" width="120"></a><br>
 <strong>Sh.M SiteWatch</strong><br>
 پایش عمومی سایت روی Cloudflare Workers با حساب یکپارچه Sh.M.<br>
 <a href="https://watch.shayanmonavari.ir">دمو</a>
