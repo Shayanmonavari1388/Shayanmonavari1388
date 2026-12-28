@@ -125,7 +125,7 @@ Android hardware and network monitoring for CPU, RAM, battery, and storage.<br>
 
 ## Architecture, testing, and security
 
-Python/JavaScript/TypeScript/PHP/Kotlin; PySide6 desktop apps with local SQLite; Cloudflare Workers + D1 + Cron for cloud products with a unified Sh.M account. SitePulse ships 76 unit tests, LiveDub documents 229 tests, SubWatch ships 10 tests, and public repositories run CI on GitHub Actions. Public-URL checks block private/localhost/metadata addresses (SSRF protection), cloud data is isolated per account, and secrets are never committed to source.
+Python/JavaScript/TypeScript/PHP/Kotlin; PySide6 desktop apps with local SQLite; Cloudflare Workers + D1 + Cron for cloud products with a unified Sh.M account. SitePulse ships 101 unit tests, LiveDub documents 229 tests, SubWatch ships 10 tests, and public repositories run CI on GitHub Actions. Public-URL checks block private/localhost/metadata addresses (SSRF protection), cloud data is isolated per account, and secrets are never committed to source.
 
 ## Sh.M Roadmap
 
@@ -230,7 +230,7 @@ Python/JavaScript/TypeScript/PHP/Kotlin; PySide6 desktop apps with local SQLite;
 
 ## معماری، تست و امنیت
 
-پایتون، جاوااسکریپت، تایپ‌اسکریپت، PHP و کاتلین؛ برنامه‌های دسکتاپ PySide6 با SQLite محلی؛ محصولات ابری روی Cloudflare Workers و D1 و Cron با حساب یکپارچه Sh.M. ‏SitePulse تعداد ۷۶ تست، LiveDub تعداد ۲۲۹ تست مستند و SubWatch تعداد ۱۰ تست دارد و مخزن‌های عمومی CI دارند. چک‌های نشانی عمومی آدرس‌های خصوصی و localhost را مسدود می‌کنند، داده ابری هر کاربر جداست و هیچ رمزی در سورس نمی‌آید.
+پایتون، جاوااسکریپت، تایپ‌اسکریپت، PHP و کاتلین؛ برنامه‌های دسکتاپ PySide6 با SQLite محلی؛ محصولات ابری روی Cloudflare Workers و D1 و Cron با حساب یکپارچه Sh.M. ‏SitePulse تعداد ۱۰۱ تست، LiveDub تعداد ۲۲۹ تست مستند و SubWatch تعداد ۱۰ تست دارد و مخزن‌های عمومی CI دارند. چک‌های نشانی عمومی آدرس‌های خصوصی و localhost را مسدود می‌کنند، داده ابری هر کاربر جداست و هیچ رمزی در سورس نمی‌آید.
 
 ## نقشه راه Sh.M
 
